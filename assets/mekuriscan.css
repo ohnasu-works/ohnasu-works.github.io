@@ -80,7 +80,7 @@ body.ms .label { color: var(--accent); }
 /* iPad・Mac */
 .ms-ipads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 @media (max-width: 720px) { .ms-ipads { grid-template-columns: 1fr; } }
-.ms-ipads img { border-radius: 14px; box-shadow: 0 16px 34px -16px rgb(0 0 0 / .45); }
+.ms-ipads img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 16px 34px -16px rgb(0 0 0 / .45); }
 .ms-ipads figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; text-align: center; }
 .ms-ipads figure { margin: 0; }
 

@@ -744,12 +744,12 @@ body.ny .stats span { white-space: nowrap; letter-spacing: -.02em; }
 /* ---------- 5アプリ並び（にゃんグリッシュ追加） ---------- */
 .try-tag.mint { background: #DDF8EC; color: #0B5A41; border: 2px solid #0B5A41; box-shadow: 0 3px 0 #0B5A41; }
 .app-card.app-eg { --app-c: #12A57A; }
-/* トップの絵：大きい画面は3列（上3枚・下2枚を中央に）。絵を少し小さくして5枚でも窮屈にしない */
+/* トップの絵：大きい画面は3列（上3枚、その下は2枚ずつ中央に）。アプリ名が見切れない大きさのまま7枚並べる */
 @media (min-width: 641px) {
   .hero-apps { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; max-width: 540px; padding-bottom: 8px; }
   .hero-apps .hero-app { grid-column: span 2; }
-  .hero-apps .hero-app:nth-child(4) { grid-column: 2 / span 2; }
-  .hero-apps .hero-app:nth-child(5) { grid-column: 4 / span 2; }
+  .hero-apps .hero-app:nth-child(4), .hero-apps .hero-app:nth-child(6) { grid-column: 2 / span 2; }
+  .hero-apps .hero-app:nth-child(5), .hero-apps .hero-app:nth-child(7) { grid-column: 4 / span 2; }
   .hero-apps .hero-app:nth-child(even), .hero-apps .hero-app:nth-child(even):hover { transform: none; }
   .hero-apps .hero-app:hover { transform: translateY(-3px); }
   .hero-apps .hero-app:nth-child(2) { margin-top: 18px; }
@@ -761,7 +761,7 @@ body.ny .stats span { white-space: nowrap; letter-spacing: -.02em; }
   .hero-apps .try-tag { font-size: 10px; padding: 3px 7px; top: 7px; left: 7px; }
 }
 @media (max-width: 640px) {
-  .hero-apps { grid-template-columns: repeat(5, 62%); }
+  .hero-apps { grid-template-columns: repeat(7, 62%); }
 }
 /* 新しいアプリの印 */
 .hero-new::after { content: "NEW"; position: absolute; top: 7px; right: 7px; z-index: 1; font: 800 10px/1 var(--font-display); padding: 4px 7px; border-radius: 999px; background: #FF4F8B; color: #fff; border: 2px solid #2B2134; }
