@@ -107,3 +107,7 @@ body.av .label { color: var(--accent); }
 .av-faq p { color: var(--muted); margin-top: 8px; }
 .av-note { font-size: 13px; color: var(--muted); margin-top: 12px; }
 .av-price .pill { justify-self: start; }
+
+/* ヒーロー：横長の画面（Mac・iPad）を1枚だけ、枠いっぱいに見せる（縦長のスマホ画像は使わない） */
+.av-stage { aspect-ratio: 16 / 10 !important; box-shadow: 0 30px 60px -34px rgb(0 0 0 / .55); }
+.av-stage img.mac { inset: 0 !important; left: 0 !important; top: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover; border-radius: 0 !important; box-shadow: none !important; transform: none !important; }
