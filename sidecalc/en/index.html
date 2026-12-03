@@ -21,6 +21,13 @@ a.sc-buy{background:#1c1c1e;color:#fff;border-color:#1c1c1e}
 .sc-feats div{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:16px;padding:16px 18px}
 .sc-feats h3{margin:0 0 6px;font-size:17px}
 .sc-feats p{margin:0;font-size:15px;color:var(--muted,#555)}
+.sc-gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 10px;-webkit-overflow-scrolling:touch}
+.sc-gal figure{flex:0 0 200px;margin:0;scroll-snap-align:start}
+.sc-gal img,.sc-ipads img{width:100%;height:auto;border-radius:14px;display:block;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.sc-ipads{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:6px 0 10px}
+@media(min-width:760px){.sc-ipads{grid-template-columns:repeat(4,1fr)}}
+.sc-ipads figure{margin:0}
+.sc-gal figcaption,.sc-ipads figcaption{font-size:13px;color:var(--muted,#555);margin-top:6px;text-align:center}
 </style>
 </head>
 <body>
@@ -38,6 +45,7 @@ a.sc-buy{background:#1c1c1e;color:#fff;border-color:#1c1c1e}
 <p class="lead">A calculator for iPhone and iPad that lets you use two calculators side by side. Compare quotes, add or remove tax, split the bill and more, all in one app.</p>
 <div class="btn-row"><a class="btn sc-buy" href="https://apps.apple.com/app/id6842263659" target="_blank" rel="noopener">View on the App Store</a></div>
 <div class="sc-feats"><div><h3>Two calculators, side by side</h3><p>Stacked in portrait, side by side in landscape. Send numbers between them and see the difference and ratio at a glance. Up to four on iPad.</p></div><div><h3>Feels like the iPhone calculator</h3><p>Same look and same layout as the built-in calculator, so there is nothing to learn. Turn sideways for scientific mode.</p></div><div><h3>Add or remove tax</h3><p>Tax rates are set for your country automatically, and you can edit them any time.</p></div><div><h3>Calculate on your Home Screen</h3><p>Tap the widget's keys to calculate without opening the app.</p></div><div><h3>Handy tools</h3><p>Split the bill with tip, discounts, currency and unit conversion. Send any result straight to the calculator.</p></div><div><h3>Themes and wallpaper</h3><p>Twelve designs including glass, plus your own photo as wallpaper. All free.</p></div></div>
+<h2>On iPhone</h2><div class="sc-gal" tabindex="0"><figure><img src="../../assets/img/sidecalc/en-iphone-1.jpg" alt="Two calculators, side by side" width="480" height="1044" loading="lazy"></figure><figure><img src="../../assets/img/sidecalc/en-iphone-2.jpg" alt="Add or remove tax in one tap" width="480" height="1044" loading="lazy"></figure><figure><img src="../../assets/img/sidecalc/en-iphone-3.jpg" alt="Split the bill with ease" width="480" height="1044" loading="lazy"></figure><figure><img src="../../assets/img/sidecalc/en-iphone-4.jpg" alt="Convert currencies, too" width="480" height="1044" loading="lazy"></figure></div><h2>On iPad</h2><div class="sc-ipads"><figure><img src="../../assets/img/sidecalc/en-ipad-1.jpg" alt="Four calculators on iPad" width="600" height="800" loading="lazy"></figure><figure><img src="../../assets/img/sidecalc/en-ipad-2.jpg" alt="Compare two amounts instantly" width="600" height="800" loading="lazy"></figure><figure><img src="../../assets/img/sidecalc/en-ipad-3.jpg" alt="Split the bill with ease" width="600" height="800" loading="lazy"></figure><figure><img src="../../assets/img/sidecalc/en-ipad-4.jpg" alt="Convert currencies, too" width="600" height="800" loading="lazy"></figure></div>
 <h2>Price</h2>
 <p>Every feature is free. Ads appear only in Settings and, at most once a day, when you switch to the dual or quad calculator. Buy “Remove Ads” once and they are gone for good.</p>
 <h2>Requirements</h2>
