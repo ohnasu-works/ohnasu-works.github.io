@@ -164,3 +164,8 @@ a.soon-card:hover { border-style: solid; }
 .foot-cats .grp { display: block !important; }
 .foot-cats .grp.more { display: grid !important; gap: 6px; }
 .foot-cats .grp.more > p { margin-bottom: 4px; }
+
+/* アプリが6本以上でも、アイコンを1列に収める（はみ出す時は少し小さくする） */
+.bn .icons { flex-wrap: nowrap; }
+.bn .icons img { flex: 0 1 38px; min-width: 0; height: auto; aspect-ratio: 1; }
+@media (max-width: 560px) { .bn .icons img { flex-basis: 32px; } }
