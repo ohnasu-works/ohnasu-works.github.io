@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="assets/site.css?v=8">
-<link rel="stylesheet" href="assets/home.css?v=2">
+<link rel="stylesheet" href="assets/home.css?v=3">
 <link rel="alternate" hreflang="en" href="en/index.html">
 </head>
 <body class="home">
@@ -29,7 +29,8 @@
     </a>
     <nav class="nav" aria-label="メインメニュー">
       <a href="#learn">学習ゲーム</a>
-      <a href="#tools">ビジネス</a>
+      <a href="#business">ビジネス</a>
+      <a href="#tools">ツール</a>
       <a class="hide-sm" href="#about">About</a>
       <a class="hide-sm" href="#contact">Contact</a>
       <a href="en/index.html" lang="en" hreflang="en">EN</a>
@@ -45,10 +46,11 @@
         <p class="label rise">Independent app studio · Japan</p>
         <h1 class="rise d2">Oh<span class="bang">!</span>nasu<span class="works">Works</span></h1>
         <p class="lead rise d3"><span class="phr">毎日を、ちょっと楽しく、</span><span class="phr">ちょっと賢く。</span></p>
-        <p class="sub rise d3">ひとりで企画から開発まで手がける、個人のアプリスタジオです。遊びながら身につく<b class="nw">学習ゲーム</b>と、仕事と毎日を助ける<b class="nw">ビジネス・ツール</b>。2つのジャンルで、使うのが楽しいアプリをつくっています。</p>
+        <p class="sub rise d3">ひとりで企画から開発まで手がける、個人のアプリスタジオです。遊びながら身につく<b class="nw">学習ゲーム</b>と、仕事を早くする<b class="nw">ビジネス</b>、毎日を助ける<b class="nw">ツール</b>。3つのジャンルで、使うのが楽しいアプリをつくっています。</p>
         <div class="btn-row rise d3">
           <a class="btn btn-learn" href="#learn" data-go="learn">学習ゲームを見る</a>
-          <a class="btn btn-biz" href="#tools" data-go="biz">ビジネス・ツールを見る</a>
+          <a class="btn btn-biz" href="#business" data-go="biz">ビジネスを見る</a>
+          <a class="btn btn-tool" href="#tools" data-go="tool">ツールを見る</a>
         </div>
       </div>
 
@@ -64,19 +66,27 @@
             <img class="dim" src="assets/img/nyankana-icon.png" alt="にゃんカナ（近日公開）">
           </span>
         </a>
-        <a class="bn biz" href="#tools" data-go="biz">
-          <span class="k">02 · Work &amp; Tools</span>
-          <h2>ビジネス・ツール</h2>
-          <p class="count"><b>5</b>本 配信中 ・ 近日 3本</p>
+        <a class="bn biz" href="#business" data-go="biz">
+          <span class="k">02 · Work</span>
+          <h2>ビジネス</h2>
+          <p class="count"><b>2</b>本 配信中 ・ 近日 2本</p>
           <span class="icons">
             <img src="assets/img/daystitch-icon.png" alt="Daystitch">
-            <img src="assets/img/glowmirror-icon.png" alt="グロウミラー">
             <img src="assets/img/pdfriend-icon.png" alt="PDFriend">
+            <img src="assets/img/mupokecam-icon.png" alt="ミュポケカム（まもなく配信）">
+            <img src="assets/img/sidecalc-icon.png" alt="SideCalc（まもなく配信）">
+          </span>
+        </a>
+        <a class="bn tool" href="#tools" data-go="tool">
+          <span class="k">03 · Tools</span>
+          <h2>ツール</h2>
+          <p class="count"><b>3</b>本 配信中 ・ 近日 2本</p>
+          <span class="icons">
+            <img src="assets/img/glowmirror-icon.png" alt="グロウミラー">
             <img src="assets/img/archivo-icon.png" alt="Archivo">
             <img src="assets/img/mekuriscan-icon.png" alt="Mekuri Scan">
             <img src="assets/img/misete-icon.png" alt="Misete（まもなく配信）">
             <img src="assets/img/dearlens-icon.png" alt="ディアレンズ（まもなく配信）">
-            <img src="assets/img/sidecalc-icon.png" alt="SideCalc（まもなく配信）">
           </span>
         </a>
         <a class="bn new" href="nyanglish/index.html">
@@ -94,7 +104,8 @@
       <div class="seg" role="group" aria-label="カテゴリで絞りこむ">
         <button type="button" data-f="all" aria-pressed="true">すべて</button>
         <button type="button" data-f="learn" aria-pressed="false">学習ゲーム <span class="n">4</span></button>
-        <button type="button" data-f="biz" aria-pressed="false">ビジネス・ツール <span class="n">8</span></button>
+        <button type="button" data-f="biz" aria-pressed="false">ビジネス <span class="n">4</span></button>
+        <button type="button" data-f="tool" aria-pressed="false">ツール <span class="n">5</span></button>
       </div>
     </div>
   </div>
@@ -154,13 +165,13 @@
     </div>
   </section>
 
-  <!-- ============ 02 ビジネス・ツール ============ -->
-  <section class="cat" id="tools">
+  <!-- ============ 02 ビジネス ============ -->
+  <section class="cat" id="business">
     <div class="wrap">
       <div class="cat-head">
         <span class="no" aria-hidden="true">02</span>
-        <h2>ビジネス・ツール <small>Work &amp; Tools</small></h2>
-        <p>仕事の段取りから、身だしなみ、ファイルの整理、旅先の会話、うちの子の写真まで。毎日開く道具だから、すぐ起動して、迷わず使えることを大切にしています。</p>
+        <h2>ビジネス <small>Work</small></h2>
+        <p>名刺の整理から、手帳と議事録、PDFの直し、見積もりの計算まで。仕事の段取りを、すっと早くするアプリです。</p>
       </div>
 
       <div class="tiles">
@@ -173,7 +184,47 @@
             <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6827145311" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="daystitch/index.html">詳しく見る</a></div>
           </div>
         </article>
+        <article class="tile" style="--c:#C8282E">
+          <a class="tile-media" href="pdfriend/index.html"><span class="flag hot">NEW</span><img src="assets/img/pdfriend/ja-tile.jpg" alt="Mac の PDFriend。PDFの文字をその場で直している実際の画面"></a>
+          <div class="tile-body">
+            <div class="tile-id"><img src="assets/img/pdfriend-icon.png" alt=""><div><h3>PDFriend</h3><p class="tag">PDFの編集・署名</p></div></div>
+            <p class="desc">PDFの文字を、<span class="nw">その場でそのまま</span>直せるPDFアプリ。<span class="nw">手書き・マーカー、</span><span class="nw">記入と署名、</span><span class="nw">ページの整理まで。</span></p>
+            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li><li>Mac</li></ul>
+            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6840377394" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="pdfriend/index.html">詳しく見る</a></div>
+          </div>
+        </article>
+        <article class="tile" style="--c:#16305A">
+          <a class="tile-media" href="mupokecam/support.html"><span class="flag hot">NEW</span><img src="assets/img/mupokecam/ja-tile.jpg" alt="iPad と iPhone の ミュポケカム。名刺の詳細と、名刺を撮る画面の実際の画面"></a>
+          <div class="tile-body">
+            <div class="tile-id"><img src="assets/img/mupokecam-icon.png" alt=""><div><h3>ミュポケカム</h3><p class="tag">名刺管理・両面スキャン</p></div></div>
+            <p class="desc">名刺を<span class="nw">撮るだけで、</span><span class="nw">名前・会社・電話を</span><span class="nw">自動で読み取り。</span><span class="nw">会社ごと・部署ごとに</span><span class="nw">まとまります。</span><span class="nw">シャッター音なしでも撮れます。</span></p>
+            <ul class="chips"><li class="st">まもなく配信</li><li>iPhone</li><li>iPad</li></ul>
+            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6841512181" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="mupokecam/support.html">詳しく見る</a></div>
+          </div>
+        </article>
+        <article class="tile" style="--c:#FF9F0A">
+          <a class="tile-media" href="sidecalc/index.html"><span class="flag hot">NEW</span><img src="assets/img/sidecalc/tile.jpg" alt="iPad と iPhone の SideCalc。4つの電卓と、2段の電卓で見積もりを比べている実際の画面"></a>
+          <div class="tile-body">
+            <div class="tile-id"><img src="assets/img/sidecalc-icon.png" alt=""><div><h3>SideCalc</h3><p class="tag">2つ並べて使える電卓</p></div></div>
+            <p class="desc">電卓を<span class="nw">2つ並べて、</span><span class="nw">見積もりの比較も</span><span class="nw">税込・税抜も</span><span class="nw">ひと目で。</span><span class="nw">ホーム画面の</span><span class="nw">ウィジェットでも計算できます。</span></p>
+            <ul class="chips"><li class="st">まもなく配信</li><li>iPhone</li><li>iPad</li></ul>
+            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6842263659" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="sidecalc/index.html">詳しく見る</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
+  <!-- ============ 03 ツール ============ -->
+  <section class="cat" id="tools">
+    <div class="wrap">
+      <div class="cat-head">
+        <span class="no" aria-hidden="true">03</span>
+        <h2>ツール <small>Tools</small></h2>
+        <p>身だしなみ、ファイルの整理、本やトレカの取り込み、旅先の会話、うちの子の写真まで。毎日開く道具だから、すぐ起動して迷わず使えることを大切にしています。</p>
+      </div>
+
+      <div class="tiles">
         <article class="tile" style="--c:#B08D57">
           <a class="tile-media" href="glowmirror/index.html" style="background:radial-gradient(ellipse at 50% 40%, #FFFFFF 0%, #F7F0E4 45%, #E6D6BB 100%)"><span class="flag">🪞 ブラウザで試せる</span><img src="assets/img/glowmirror/ja-ipad-mirror.jpg" alt="iPadのグロウミラー。4Kの鏡に口紅を塗る女性が映った実際の画面"></a>
           <div class="tile-body">
@@ -183,7 +234,6 @@
             <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6830239432" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="glowmirror/index.html">詳しく見る</a></div>
           </div>
         </article>
-
         <article class="tile" style="--c:#2F6FD6">
           <a class="tile-media" href="archivo/index.html"><span class="flag hot">NEW</span><img src="assets/img/archivo/ja-mac-1.jpg" alt="Mac の Archivo。ZIPの中身を一覧で見ている実際の画面"></a>
           <div class="tile-body">
@@ -193,7 +243,6 @@
             <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6840046088" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="archivo/index.html">詳しく見る</a></div>
           </div>
         </article>
-
         <article class="tile" style="--c:#5A5550">
           <a class="tile-media" href="mekuriscan/index.html"><span class="flag hot">NEW</span><img src="assets/img/mekuriscan/ja-tile.jpg" alt="iPad の Mekuri Scan。トレカの一覧と、漫画・雑誌の本棚の実際の画面"></a>
           <div class="tile-body">
@@ -201,16 +250,6 @@
             <p class="desc">トレカは<span class="nw">表と裏で1枚に</span>、漫画や雑誌は<span class="nw">めくって1冊に</span>。撮ってきれいに整理できて、<span class="nw">読書ビュワー</span>としても使えます。</p>
             <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li><li>Mac</li></ul>
             <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6830664832" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="mekuriscan/index.html">詳しく見る</a></div>
-          </div>
-        </article>
-
-        <article class="tile" style="--c:#C8282E">
-          <a class="tile-media" href="pdfriend/index.html"><span class="flag hot">NEW</span><img src="assets/img/pdfriend/ja-tile.jpg" alt="Mac の PDFriend。PDFの文字をその場で直している実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/pdfriend-icon.png" alt=""><div><h3>PDFriend</h3><p class="tag">PDFの編集・署名</p></div></div>
-            <p class="desc">PDFの文字を、<span class="nw">その場でそのまま</span>直せるPDFアプリ。<span class="nw">手書き・マーカー、</span><span class="nw">記入と署名、</span><span class="nw">ページの整理まで。</span></p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li><li>Mac</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6840377394" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="pdfriend/index.html">詳しく見る</a></div>
           </div>
         </article>
         <article class="tile" style="--c:#0E8C74">
@@ -231,18 +270,10 @@
             <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6841520517" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="dearlens/index.html">詳しく見る</a></div>
           </div>
         </article>
-        <article class="tile" style="--c:#FF9F0A">
-          <a class="tile-media" href="sidecalc/index.html"><span class="flag hot">NEW</span><img src="assets/img/sidecalc/tile.jpg" alt="iPad と iPhone の SideCalc。4つの電卓と、2段の電卓で見積もりを比べている実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/sidecalc-icon.png" alt=""><div><h3>SideCalc</h3><p class="tag">2つ並べて使える電卓</p></div></div>
-            <p class="desc">電卓を<span class="nw">2つ並べて、</span><span class="nw">見積もりの比較も</span><span class="nw">税込・税抜も</span><span class="nw">ひと目で。</span><span class="nw">ホーム画面の</span><span class="nw">ウィジェットでも計算できます。</span></p>
-            <ul class="chips"><li class="st">まもなく配信</li><li>iPhone</li><li>iPad</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6842263659" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="sidecalc/index.html">詳しく見る</a></div>
-          </div>
-        </article>
       </div>
     </div>
   </section>
+
 
   <!-- about -->
   <section class="h-about" id="about">
@@ -299,17 +330,23 @@
         <div><span>にゃんパス</span><a href="nyanpass/index.html">紹介</a><a href="nyanpass/support.html">サポート</a><a href="nyanpass/privacy.html">プライバシー</a></div>
       </div>
     </nav>
-    <nav class="grp biz" aria-label="ビジネス・ツール">
-      <p>ビジネス・ツール</p>
+    <nav class="grp biz" aria-label="ビジネス">
+      <p>ビジネス</p>
       <div class="apps">
         <div><span>Daystitch</span><a href="daystitch/index.html">紹介</a><a href="daystitch/support.html">サポート</a><a href="daystitch/privacy.html">プライバシー</a></div>
+        <div><span>PDFriend</span><a href="pdfriend/index.html">紹介</a><a href="pdfriend/support.html">サポート</a><a href="pdfriend/privacy.html">プライバシー</a></div>
+        <div><span>ミュポケカム</span><a href="mupokecam/support.html">サポート</a><a href="mupokecam/privacy.html">プライバシー</a></div>
+        <div><span>SideCalc</span><a href="sidecalc/index.html">紹介</a><a href="sidecalc/support.html">サポート</a><a href="sidecalc/privacy.html">プライバシー</a></div>
+      </div>
+    </nav>
+    <nav class="grp tool" aria-label="ツール">
+      <p>ツール</p>
+      <div class="apps">
         <div><span>グロウミラー</span><a href="glowmirror/index.html">紹介</a><a href="glowmirror/support.html">サポート</a><a href="glowmirror/privacy.html">プライバシー</a></div>
         <div><span>Archivo</span><a href="archivo/index.html">紹介</a><a href="archivo/support.html">サポート</a><a href="archivo/privacy.html">プライバシー</a></div>
         <div><span>Mekuri Scan</span><a href="mekuriscan/index.html">紹介</a><a href="mekuriscan/support.html">サポート</a><a href="mekuriscan/privacy.html">プライバシー</a></div>
-        <div><span>PDFriend</span><a href="pdfriend/index.html">紹介</a><a href="pdfriend/support.html">サポート</a><a href="pdfriend/privacy.html">プライバシー</a></div>
         <div><span>Misete</span><a href="misete/index.html">紹介</a><a href="misete/support.html">サポート</a><a href="misete/privacy.html">プライバシー</a></div>
         <div><span>ディアレンズ</span><a href="dearlens/index.html">紹介</a><a href="dearlens/support.html">サポート</a><a href="dearlens/privacy.html">プライバシー</a></div>
-        <div><span>SideCalc</span><a href="sidecalc/index.html">紹介</a><a href="sidecalc/support.html">サポート</a><a href="sidecalc/privacy.html">プライバシー</a></div>
       </div>
     </nav>
     <nav class="grp more" aria-label="そのほか">
@@ -330,7 +367,7 @@
       body.setAttribute('data-filter', f);
       btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.f === f ? 'true' : 'false'); });
       if (scroll) {
-        var target = document.getElementById(f === 'biz' ? 'tools' : 'learn');
+        var target = document.getElementById({learn:'learn', biz:'business', tool:'tools', all:'learn'}[f] || 'learn');
         if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     }
@@ -339,9 +376,10 @@
       a.addEventListener('click', function (e) { e.preventDefault(); setFilter(a.dataset.go, true); });
     });
     if (location.hash === '#learn') setFilter('learn');
-    if (location.hash === '#tools') setFilter('biz');
-    document.querySelectorAll('.nav a[href="#learn"], .nav a[href="#tools"]').forEach(function (a) {
-      a.addEventListener('click', function (e) { e.preventDefault(); setFilter(a.getAttribute('href') === '#learn' ? 'learn' : 'biz', true); });
+    if (location.hash === '#business') setFilter('biz');
+    if (location.hash === '#tools') setFilter('tool');
+    document.querySelectorAll('.nav a[href="#learn"], .nav a[href="#business"], .nav a[href="#tools"]').forEach(function (a) {
+      a.addEventListener('click', function (e) { e.preventDefault(); setFilter({'#learn':'learn','#business':'biz','#tools':'tool'}[a.getAttribute('href')], true); });
     });
 
     /* セールなど期限つきの表示は、期限の次の日（日本時間）から自動で消す */
