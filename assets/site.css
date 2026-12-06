@@ -785,3 +785,16 @@ body.ny .stats span { white-space: nowrap; letter-spacing: -.02em; }
 }
 .app-card.app-ms .media img { object-fit: cover; object-position: 50% 18%; }
 @media (min-width: 900px) { .fg-cols { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+
+/* Oh!nasu Works ロゴ（2026-12：ヘッダーのブランド表示をロゴ画像に） */
+.brand img.logo { height: 25px; width: auto; flex: none; display: block; }
+.brand img.logo-d { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .brand img.logo-l { display: none; }
+  :root:not([data-theme="light"]) .brand img.logo-d { display: block; }
+}
+:root[data-theme="dark"] .brand img.logo-l { display: none; }
+:root[data-theme="dark"] .brand img.logo-d { display: block; }
+@media (max-width: 420px) { .brand img.logo { height: 21px; } }
+@media (max-width: 360px) { .brand img.logo { height: 18px; } }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

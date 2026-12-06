@@ -222,3 +222,5 @@ a.soon-card:hover { border-style: solid; }
 /* NEWカード：名前の途中で改行しない */
 .bn.new b { white-space: nowrap; }
 .bn.new b .badge-new { display: table; margin: 0 0 6px; }
+/* 見出しの「!」＝緑のヘタと紫のナス */
+.h-hero h1 .bang svg.egg { display: inline-block; width: .30em; height: .72em; vertical-align: baseline; margin: 0 .02em; }
