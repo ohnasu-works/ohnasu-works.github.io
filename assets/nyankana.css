@@ -155,3 +155,25 @@ body.nk .label { color: var(--accent); }
 .nk-rounds .ex { font-size: 20px; font-weight: 700; margin: 6px 0; letter-spacing: .02em; }
 .nk-rounds span { color: var(--muted); font-size: 14px; }
 .av-stage img.mac { object-position: center 40%; }
+
+/* アプリの画面（iPhone） */
+.nk-shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 36px 0 8px; }
+.nk-shots figure, .nk-ipads figure { margin: 0; }
+.nk-shots img { display: block; width: 100%; height: auto; aspect-ratio: 480 / 1044; border-radius: 22px; border: 3px solid #fff; box-shadow: 0 18px 36px -18px rgb(0 0 0 / .5); background: #eee; }
+.nk-shots figcaption, .nk-ipads figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; text-align: center; font-weight: 600; }
+.nk-shots-hint { display: none; font-size: 12px; color: var(--muted); text-align: center; margin: 0 0 8px; }
+@media (max-width: 720px) {
+  .nk-shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding: 4px 16px 18px; margin: 28px -16px 0; -webkit-overflow-scrolling: touch; }
+  .nk-shots figure { flex: 0 0 56%; scroll-snap-align: center; }
+  .nk-shots-hint { display: block; }
+}
+
+/* iPad */
+.section-head.nk-sub { margin-top: clamp(48px, 7vw, 84px); }
+.nk-ipads { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.nk-ipads img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 16px; box-shadow: 0 16px 34px -16px rgb(0 0 0 / .45); }
+@media (max-width: 860px) { .nk-ipads { grid-template-columns: repeat(2, 1fr); } }
+
+/* ヒーローのiPhone */
+.av-stage img.phone { position: absolute; z-index: 3; width: 22%; height: auto; aspect-ratio: 480 / 1044; right: 3.5%; bottom: 5%; left: auto; top: auto; border-radius: 16px; border: 3px solid #fff; box-shadow: 0 22px 40px -16px rgb(0 0 0 / .6); transform: rotate(3deg); }
+.av-stats b { white-space: nowrap; font-size: clamp(20px, 2.3vw, 30px); }
