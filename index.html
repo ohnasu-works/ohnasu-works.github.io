@@ -5,416 +5,324 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Oh!nasu Works</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Oh!nasu Works（おなすワークス）は、ひとりで企画から開発まで手がける個人のアプリスタジオです。遊びながら学べる学習ゲーム（にゃんグル・にゃんパス・にゃんグリッシュ）と、仕事と毎日に役立つビジネス・ツール（Daystitch・グロウミラー）をつくっています。">
+<meta name="description" content="Oh!nasu Works（おなすワークス）は、ひとりで企画から開発まで手がける個人のアプリスタジオです。遊びながら学べる学習ゲームと、仕事と毎日に役立つアプリを14本つくっています。">
 <meta property="og:title" content="Oh!nasu Works">
-<meta property="og:description" content="遊びながら学べる学習ゲームと、仕事と毎日に役立つビジネス・ツール。">
+<meta property="og:description" content="遊びながら学べる学習ゲームと、仕事と毎日に役立つアプリ。">
 <meta property="og:image" content="https://ohnasu-works.github.io/assets/img/ohnasu-icon.png">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=8">
-<link rel="stylesheet" href="assets/home.css?v=4">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=LINE+Seed+JP:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="assets/home.css?v=5">
 <link rel="alternate" hreflang="en" href="en/index.html">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="home">
+<!-- トップページ。動きは assets/home.js、見た目は assets/home.css。
+     アプリを増やす時：<article class="app"> を1つコピーし、メニュー（#menu）と下の一覧（.index）、お知らせ（#news）にも足す。
+     日本語の文には、言葉の切れ目に見えない区切り（ゼロ幅スペース）が入っている。 -->
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Oh!nasu Works トップへ">
-      <img class="logo logo-l" src="assets/img/ohnasu-works-logo-wide.svg" alt="Oh!nasu Works" width="190" height="25">
-      <img class="logo logo-d" src="assets/img/ohnasu-works-logo-wide-dark.svg" alt="" width="190" height="25">
-      <span><small>おなすワークス</small></span>
-    </a>
-    <nav class="nav" aria-label="メインメニュー">
-      <a href="#learn">学習ゲーム</a>
-      <a href="#business">ビジネス</a>
-      <a href="#tools">ツール</a>
-      <a class="hide-sm" href="#about">About</a>
-      <a class="hide-sm" href="#contact">Contact</a>
-      <a href="en/index.html" lang="en" hreflang="en">EN</a>
-    </nav>
-  </div>
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Oh!nasu Works トップ">
+    <img class="l" src="assets/img/ohnasu-works-logo-wide.svg" alt="Oh!nasu Works" width="190" height="25"><img class="d" src="assets/img/ohnasu-works-logo-wide-dark.svg" alt="" width="190" height="25">
+  </a>
+  <nav class="nav" aria-label="メインメニュー">
+    <a href="#learn">学習ゲーム</a><a href="#business">ビジネス</a><a href="#tools">ツール</a><a href="#news">お知らせ</a><a href="#contact">お問い合わせ</a>
+  </nav>
+  <a class="lang" href="en/index.html" lang="en" hreflang="en">English</a>
+  <button class="menu-b" type="button" aria-expanded="false" aria-controls="menu">メニュー</button>
 </header>
+<div class="menu" id="menu" hidden>
+  <div class="menu-in">
+      <div><a class="mh" href="#learn">学習ゲーム</a><ul><li><a href="nyanglish/index.html"><img src="assets/img/home/icons/nyanglish.webp" alt="" width="96" height="96" loading="lazy">にゃん<wbr>グリッシュ</a></li><li><a href="nyangul/index.html"><img src="assets/img/home/icons/nyangul.webp" alt="" width="96" height="96" loading="lazy">にゃん<wbr>グル</a></li><li><a href="nyanpass/index.html"><img src="assets/img/home/icons/nyanpass.webp" alt="" width="96" height="96" loading="lazy">にゃん<wbr>パス</a></li><li><a href="nyankana/index.html"><img src="assets/img/home/icons/nyankana.webp" alt="" width="96" height="96" loading="lazy">にゃん<wbr>カナ</a></li></ul></div>
+      <div><a class="mh" href="#business">ビジネス</a><ul><li><a href="daystitch/index.html"><img src="assets/img/home/icons/daystitch.webp" alt="" width="96" height="96" loading="lazy">Daystitch</a></li><li><a href="pdfriend/index.html"><img src="assets/img/home/icons/pdfriend.webp" alt="" width="96" height="96" loading="lazy">PDFriend</a></li><li><a href="mupokecam/index.html"><img src="assets/img/home/icons/mupokecam.webp" alt="" width="96" height="96" loading="lazy">ミュポケカム</a></li><li><a href="sidecalc/index.html"><img src="assets/img/home/icons/sidecalc.webp" alt="" width="96" height="96" loading="lazy">SideCalc</a></li></ul></div>
+      <div><a class="mh" href="#tools">ツール</a><ul><li><a href="glowmirror/index.html"><img src="assets/img/home/icons/glowmirror.webp" alt="" width="96" height="96" loading="lazy">グロウミラー</a></li><li><a href="biasboard/index.html"><img src="assets/img/home/icons/biasboard.webp" alt="" width="96" height="96" loading="lazy">BiasBoard</a></li><li><a href="misete/index.html"><img src="assets/img/home/icons/misete.webp" alt="" width="96" height="96" loading="lazy">Misete</a></li><li><a href="mekuriscan/index.html"><img src="assets/img/home/icons/mekuriscan.webp" alt="" width="96" height="96" loading="lazy">Mekuri Scan</a></li><li><a href="dearlens/index.html"><img src="assets/img/home/icons/dearlens.webp" alt="" width="96" height="96" loading="lazy">ディアレンズ</a></li><li><a href="archivo/index.html"><img src="assets/img/home/icons/archivo.webp" alt="" width="96" height="96" loading="lazy">Archivo</a></li></ul></div>
+      <div class="menu-more"><a href="#news">お知らせ</a><a href="#about">スタジオについて</a><a href="#contact">お問い合わせ</a></div>
+  </div>
+</div>
 
 <main>
-  <!-- ヒーロー -->
-  <section class="h-hero">
-    <div class="wrap grid">
-      <div>
-        <p class="label rise">Independent app studio · Japan</p>
-        <h1 class="rise d2">Oh<span class="bang"><svg class="egg" viewBox="0 0 30 72" aria-hidden="true"><path d="M15 1C10.5 1 9.6 4.5 10 10L12 35C12.3 38 17.7 38 18 35L20 10C20.4 4.5 19.5 1 15 1Z" fill="currentColor"/><path d="M15 44C9.5 44 6.5 49 6 55C5.4 63 9 71.5 15.5 71.5C22 71.5 25 64.5 24.3 57C23.8 50 20.5 44 15 44Z" style="fill:var(--brand)"/><path d="M6.8 51.5C8 46.5 11.5 43.5 15 43.5C18.5 43.5 22 46.5 23.2 51.5L20 49.8L17.8 53.2L15 50.2L12.2 53.2L10 49.8Z" fill="currentColor"/><ellipse cx="10.6" cy="60" rx="1.7" ry="4" fill="#fff" fill-opacity=".35"/></svg><span class="vh">!</span></span>nasu<span class="works">Works</span></h1>
-        <p class="lead rise d3"><span class="phr">毎日を、ちょっと楽しく、</span><span class="phr">ちょっと賢く。</span></p>
-        <p class="sub rise d3">ひとりで企画から開発まで手がける、個人のアプリスタジオです。遊びながら身につく<b class="nw">学習ゲーム</b>と、仕事を早くする<b class="nw">ビジネス</b>、毎日を助ける<b class="nw">ツール</b>。3つのジャンルで、使うのが楽しいアプリをつくっています。</p>
-        <div class="btn-row rise d3">
-          <a class="btn btn-learn" href="#learn" data-go="learn">学習ゲームを見る</a>
-          <a class="btn btn-biz" href="#business" data-go="biz">ビジネスを見る</a>
-          <a class="btn btn-tool" href="#tools" data-go="tool">ツールを見る</a>
-        </div>
-      </div>
+  <section class="hero" aria-labelledby="h1">
+    <h1 id="h1">Oh<span class="bang"><svg class="egg" viewBox="0 0 30 72" aria-hidden="true"><path d="M15 1C10.5 1 9.6 4.5 10 10L12 35C12.3 38 17.7 38 18 35L20 10C20.4 4.5 19.5 1 15 1Z" fill="currentColor"/><path d="M15 44C9.5 44 6.5 49 6 55C5.4 63 9 71.5 15.5 71.5C22 71.5 25 64.5 24.3 57C23.8 50 20.5 44 15 44Z" style="fill:var(--brand)"/><path d="M6.8 51.5C8 46.5 11.5 43.5 15 43.5C18.5 43.5 22 46.5 23.2 51.5L20 49.8L17.8 53.2L15 50.2L12.2 53.2L10 49.8Z" fill="currentColor"/><ellipse cx="10.6" cy="60" rx="1.7" ry="4" fill="#fff" fill-opacity=".35"/></svg><span class="vh">!</span></span>nasu <span class="works">Works</span></h1>
+    <p class="lead">毎日を、​ちょっと楽しく、​ちょっと賢く。</p>
+    <div class="cast" role="group" aria-label="さわると話すキャラクターたち">
+      <button class="ch" type="button" style="--w:17%;--x:2%;--y:0%;--z:1;--i:0;--mw:34%;--mx:-7%;--my:0%" aria-label="海坊主 うみぼうず"><img src="assets/img/nyankana/umibozu.webp" alt="" width="417" height="420"><span class="say"><b>海坊主</b>うみぼうず</span></button>
+      <button class="ch" type="button" style="--w:15%;--x:82.5%;--y:0%;--z:1;--i:1;--mw:32%;--mx:74%;--my:0%" aria-label="なまはげ 悪い子はいねがー"><img src="assets/img/nyankana/namahage.webp" alt="" width="397" height="420"><span class="say"><b>なまはげ</b>悪い子はいねがー</span></button>
+      <button class="ch lg" type="button" style="--w:15.5%;--x:66%;--y:8%;--z:1;--i:2" aria-label="九尾の狐 きゅうびのきつね"><img src="assets/img/nyankana/kyubi.webp" alt="" width="420" height="413"><span class="say"><b>九尾の狐</b>きゅうびのきつね</span></button>
+      <button class="ch" type="button" style="--w:14.5%;--x:20.5%;--y:3%;--z:1;--i:3;--mw:27%;--mx:16%;--my:21%" aria-label="シーサー 沖縄の守り神"><img src="assets/img/nyankana/shisa.webp" alt="" width="394" height="420"><span class="say"><b>シーサー</b>沖縄の守り神</span></button>
+      <button class="ch fl" type="button" style="--w:8.6%;--x:24.6%;--y:60%;--z:2;--i:4;--mw:18%;--mx:73%;--my:56%" aria-label="一反もめん いったんもめん"><img src="assets/img/nyankana/ittan.webp" alt="" width="334" height="420"><span class="say"><b>一反もめん</b>いったんもめん</span></button>
+      <button class="ch" type="button" style="--w:13.5%;--x:33.5%;--y:0%;--z:3;--i:5;--mw:27%;--mx:17%;--my:0%" aria-label="こんにちは にゃんカナのソラ"><img src="assets/img/nyankana/sora_full.webp" alt="" width="341" height="700"><span class="say"><b>こんにちは</b>にゃんカナのソラ</span></button>
+      <button class="ch" type="button" style="--w:13%;--x:54.5%;--y:0%;--z:3;--i:6;--mw:26%;--mx:57%;--my:0%" aria-label="はじめまして にゃんカナのユイ"><img src="assets/img/nyankana/yui_full.webp" alt="" width="327" height="700"><span class="say"><b>はじめまして</b>にゃんカナのユイ</span></button>
+      <button class="ch" type="button" style="--w:18.5%;--x:41.2%;--y:0%;--z:5;--i:7;--mw:38%;--mx:31%;--my:0%" aria-label="遊んでって！ しゃべる猫のニャン"><img src="assets/img/nyankana/nyan_hero.webp" alt="" width="520" height="558"><span class="say"><b>遊んでって！</b>しゃべる猫のニャン</span></button>
+      <button class="ch" type="button" style="--w:9%;--x:16.5%;--y:0%;--z:4;--i:8;--mw:18%;--mx:7%;--my:0%" aria-label="pudding プリン"><img src="nyanglish/img/foes/f1.webp" alt="" width="175" height="172"><span class="say"><b>pudding</b>プリン</span></button>
+      <button class="ch lg" type="button" style="--w:9.5%;--x:25.5%;--y:0%;--z:4;--i:9" aria-label="fox キツネ"><img src="nyanglish/img/foes/f10.webp" alt="" width="255" height="260"><span class="say"><b>fox</b>キツネ</span></button>
+      <button class="ch" type="button" style="--w:7.6%;--x:68.5%;--y:0%;--z:4;--i:10;--mw:15%;--mx:76%;--my:0%" aria-label="robot ロボット"><img src="nyanglish/img/foes/f3.webp" alt="" width="141" height="173"><span class="say"><b>robot</b>ロボット</span></button>
+      <button class="ch lg" type="button" style="--w:9%;--x:75.8%;--y:0%;--z:4;--i:11" aria-label="macaron マカロン"><img src="nyanglish/img/foes/f7.webp" alt="" width="260" height="222"><span class="say"><b>macaron</b>マカロン</span></button>
+      <button class="ch lg" type="button" style="--w:7.6%;--x:95%;--y:0%;--z:4;--i:12" aria-label="hamster ハムスター"><img src="nyanglish/img/foes/f9.webp" alt="" width="133" height="148"><span class="say"><b>hamster</b>ハムスター</span></button>
+      <button class="ch lg" type="button" style="--w:8%;--x:-1.2%;--y:0%;--z:3;--i:13" aria-label="toast トースト"><img src="nyanglish/img/foes/f8.webp" alt="" width="246" height="260"><span class="say"><b>toast</b>トースト</span></button>
+      <button class="ch fl" type="button" style="--w:8.5%;--x:11%;--y:58%;--z:2;--i:14;--mw:17%;--mx:6%;--my:62%" aria-label="jelly ゼリー"><img src="nyanglish/img/foes/f11.webp" alt="" width="260" height="210"><span class="say"><b>jelly</b>ゼリー</span></button>
+      <button class="ch fl lg" type="button" style="--w:5.4%;--x:78%;--y:62%;--z:2;--i:15" aria-label="kendama けん玉"><img src="nyanglish/img/foes/f5.webp" alt="" width="158" height="260"><span class="say"><b>kendama</b>けん玉</span></button>
+      <button class="ch fl lg" type="button" style="--w:8%;--x:91%;--y:58%;--z:2;--i:16" aria-label="letter 手紙"><img src="nyanglish/img/foes/f4.webp" alt="" width="234" height="167"><span class="say"><b>letter</b>手紙</span></button>
+    </div>
+  </section>
 
-      <div class="bento rise d2">
-        <a class="bn learn" href="#learn" data-go="learn">
-          <span class="k">01 · Learn &amp; Play</span>
+  <section class="learn" id="learn" style="--c:#0C7A62">
+    <div class="wrap">
+      <div class="learn-head">
           <h2>学習ゲーム</h2>
-          <p class="count"><b>3</b>本 配信中 ・ 近日 1本</p>
-          <span class="icons">
-            <img src="nyanglish/img/icon.webp" alt="にゃんグリッシュ">
-            <img src="assets/img/nyangul/icon.png" alt="にゃんグル">
-            <img src="nyanpass/img/icon.webp" alt="にゃんパス">
-            <img class="dim" src="assets/img/nyankana-icon.png" alt="にゃんカナ（近日公開）">
-          </span>
-        </a>
-        <a class="bn biz" href="#business" data-go="biz">
-          <span class="k">02 · Work</span>
-          <h2>ビジネス</h2>
-          <p class="count"><b>4</b>本 配信中</p>
-          <span class="icons">
-            <img src="assets/img/daystitch-icon.png" alt="Daystitch">
-            <img src="assets/img/pdfriend-icon.png" alt="PDFriend">
-            <img src="assets/img/sidecalc-icon.png" alt="SideCalc">
-            <img src="assets/img/mupokecam-icon.png" alt="ミュポケカム">
-          </span>
-        </a>
-        <a class="bn tool" href="#tools" data-go="tool">
-          <span class="k">03 · Tools</span>
-          <h2>ツール</h2>
-          <p class="count"><b>6</b>本 配信中</p>
-          <span class="icons">
-            <img src="assets/img/glowmirror-icon.png" alt="グロウミラー">
-            <img src="assets/img/archivo-icon.png" alt="Archivo">
-            <img src="assets/img/mekuriscan-icon.png" alt="Mekuri Scan">
-            <img src="assets/img/misete-icon.png" alt="Misete">
-            <img src="assets/img/dearlens-icon.png" alt="ディアレンズ">
-            <img src="assets/img/biasboard-icon.png" alt="BiasBoard">
-          </span>
-        </a>
-        <a class="bn new" href="nyanglish/index.html">
-          <img src="nyanglish/img/icon.webp" alt="">
-          <span><b><span class="badge-new">NEW</span>にゃんグリッシュ</b><small><span class="phr">ゲームで中学・高校の英語をやり直し。</span><span class="phr" data-until="2026-12-26">プレミアムは<span class="nw">12月26日まで</span>半額。</span></small></span>
-          <span class="go" aria-hidden="true">→</span>
-        </a>
+          <p>遊んでいるうちに、​身に​つく。​4本とも、​ここで​少し遊べます。</p>
+        <button class="still" type="button">動きを止める</button>
       </div>
-    </div>
-  </section>
-
-  <!-- カテゴリ切りかえ -->
-  <div class="h-filter" id="apps">
-    <div class="wrap">
-      <div class="seg" role="group" aria-label="カテゴリで絞りこむ">
-        <button type="button" data-f="all" aria-pressed="true">すべて</button>
-        <button type="button" data-f="learn" aria-pressed="false">学習ゲーム <span class="n">4</span></button>
-        <button type="button" data-f="biz" aria-pressed="false">ビジネス <span class="n">4</span></button>
-        <button type="button" data-f="tool" aria-pressed="false">ツール <span class="n">6</span></button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ============ 01 学習ゲーム ============ -->
-  <section class="cat" id="learn">
-    <div class="wrap">
-      <div class="cat-head">
-        <span class="no" aria-hidden="true">01</span>
-        <h2>学習ゲーム <small>Learn &amp; Play</small></h2>
-        <p>遊んでいるうちに、気づけば身についている。語学も資格も、しゃべる猫「ニャン」と一緒に。勉強に必要なものは無料で始められます。</p>
-      </div>
-
-      <div class="tiles">
-        <!-- タイルの見本：アプリを増やすときはこの article をコピー -->
-        <article class="tile" style="--c:#1FAE8C">
-          <a class="tile-media" href="nyanglish/index.html"><span class="flag hot" data-until="2026-12-26">NEW・半額セール中</span><img src="nyanglish/img/ensemble.webp?v=2" alt="にゃんグリッシュの主人公ケンとリン、猫のニャンと、英単語の名前のモンスターたち" style="object-position:50% 40%"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="nyanglish/img/icon.webp" alt=""><div><h3>にゃんグリッシュ</h3><p class="tag">ゲームで遊んで、英語がよみがえる</p></div></div>
-            <p class="desc">ことばを食べるモンスターに英語で立ち向かう、<span class="nw">大人の英語やり直しゲーム。</span><span class="nw">中1〜高3の190ステージ</span>とTOEICモード。</p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li><li>Mac</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6835380718" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="nyanglish/index.html">詳しく見る</a></div>
+      <div class="stage">
+        <div class="tabs" role="tablist" aria-label="学習ゲームをえらぶ">
+          <button type="button" role="tab" id="tab-nyanglish" aria-controls="st-nyanglish" aria-selected="true" data-c="#0C7A62"><img src="assets/img/home/icons/nyanglish.webp" alt="" width="96" height="96"><span>にゃん<wbr>グリッシュ</span><i></i></button>
+          <button type="button" role="tab" id="tab-nyangul" aria-controls="st-nyangul" aria-selected="false" tabindex=-1 data-c="#C41C61"><img src="assets/img/home/icons/nyangul.webp" alt="" width="96" height="96"><span>にゃん<wbr>グル</span><i></i></button>
+          <button type="button" role="tab" id="tab-nyanpass" aria-controls="st-nyanpass" aria-selected="false" tabindex=-1 data-c="#1A69AB"><img src="assets/img/home/icons/nyanpass.webp" alt="" width="96" height="96"><span>にゃん<wbr>パス</span><i></i></button>
+          <button type="button" role="tab" id="tab-nyankana" aria-controls="st-nyankana" aria-selected="false" tabindex=-1 data-c="#B5381C"><img src="assets/img/home/icons/nyankana.webp" alt="" width="96" height="96"><span>にゃん<wbr>カナ</span><i></i></button>
+        </div>
+        <div class="pans">
+        <article class="pan is-on" id="st-nyanglish" role="tabpanel" aria-labelledby="tab-nyanglish">
+          <div class="pan-art">
+            <div class="frame"><img src="nyanglish/img/ensemble.webp?v=2" alt="ケンとリン、猫のニャンが、英単語のモンスターと向き合うイラスト" width="1200" height="750" style="object-position:50% 78%"></div>
+            <div class="quiz" data-quiz="{&quot;kind&quot;: &quot;img&quot;, &quot;items&quot;: [[&quot;nyanglish/img/foes/f1.webp&quot;, &quot;プリン&quot;, [&quot;pudding&quot;, &quot;puppy&quot;, &quot;pumpkin&quot;]], [&quot;nyanglish/img/foes/f9.webp&quot;, &quot;ハムスター&quot;, [&quot;hammer&quot;, &quot;hamster&quot;, &quot;hanger&quot;]], [&quot;nyanglish/img/foes/f4.webp&quot;, &quot;手紙&quot;, [&quot;ladder&quot;, &quot;later&quot;, &quot;letter&quot;]], [&quot;nyanglish/img/foes/f10.webp&quot;, &quot;キツネ&quot;, [&quot;fox&quot;, &quot;box&quot;, &quot;fog&quot;]], [&quot;nyanglish/img/foes/f2.webp&quot;, &quot;カレンダー&quot;, [&quot;cylinder&quot;, &quot;calendar&quot;, &quot;candle&quot;]]]}"><div class="q-see" aria-hidden="true"></div><div class="q-main"><p class="q-ask">この​モンスターを​英語で​言うと？</p><div class="q-opts"></div></div></div>
+          </div>
+          <div class="pan-txt">
+            <span class="flag" data-until="2026-12-26">プレミアム半額 12月26日まで</span>
+            <h3>にゃんグリッシュ</h3>
+            <p class="tag">ゲームで​遊んで、​英語が​よみが​える</p>
+            <p class="desc">ことばを​食べる​モンスターに、​英語で​立ち向かう。​中1〜高3の​190ステージと、​TOEICモード。</p>
+            <p class="on">iPhone・iPad・Mac</p>
+            <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6835380718" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="nyanglish/index.html">くわしく​見る</a></div>
           </div>
         </article>
-
-        <article class="tile" style="--c:#E6337A">
-          <a class="tile-media" href="nyangul/index.html"><span class="flag">🎈 ブラウザで遊べる</span><img src="assets/img/nyangul/ensemble.jpg" alt="にゃんグルのキャラクターたちが集まったにぎやかなイラスト"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/nyangul/icon.png" alt=""><div><h3>にゃんグル</h3><p class="tag">ゲームで覚える韓国語</p></div></div>
-            <p class="desc">推しと一緒にデビューを目指す、韓国語学習ゲーム。ハングルから文法・敬語・若者言葉、<span class="nw">TOPIK形式</span>の模擬試験まで。</p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6829421894" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="nyangul/index.html">詳しく見る</a></div>
+        <article class="pan" id="st-nyangul" role="tabpanel" aria-labelledby="tab-nyangul">
+          <div class="pan-art">
+            <div class="frame"><img src="assets/img/nyangul/ensemble.jpg" alt="にゃんグルのキャラクターたちが歌い踊るイラスト" width="1200" height="669" style="object-position:50% 50%" loading="lazy"></div>
+            <div class="quiz" data-quiz="{&quot;kind&quot;: &quot;txt&quot;, &quot;items&quot;: [[&quot;안녕&quot;, &quot;アンニョン&quot;, [&quot;こんにちは&quot;, &quot;ごめんね&quot;, &quot;おやすみ&quot;], 0], [&quot;대박&quot;, &quot;テバク&quot;, [&quot;眠い&quot;, &quot;すごい！&quot;, &quot;まずい&quot;], 1], [&quot;고마워&quot;, &quot;コマウォ&quot;, [&quot;またね&quot;, &quot;は​やく&quot;, &quot;ありがとう&quot;], 2], [&quot;맛있어&quot;, &quot;マシッソ&quot;, [&quot;おいしい&quot;, &quot;寒い&quot;, &quot;かわいい&quot;], 0]]}"><div class="q-see" aria-hidden="true"></div><div class="q-main"><p class="q-ask">この​韓国語の​意味は？</p><div class="q-opts"></div></div></div>
+          </div>
+          <div class="pan-txt">
+            
+            <h3>にゃんグル</h3>
+            <p class="tag">ゲームで​覚える​韓国語</p>
+            <p class="desc">推しと​一緒に、​デビューを​目指す。​ハングルから​文法、​若者言葉、​TOPIK形式の​模擬試験まで。</p>
+            <p class="on">iPhone・iPad</p>
+            <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6829421894" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="nyangul/index.html">くわしく​見る</a></div>
           </div>
         </article>
-
-        <article class="tile" style="--c:#2B8FD6">
-          <a class="tile-media" href="nyanpass/index.html"><span class="flag">📝 過去問2,000問以上</span><img src="nyanpass/img/ensemble.webp" alt="にゃんパスのキャラクターたちがゲームで遊ぶにぎやかなイラスト"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="nyanpass/img/icon.webp" alt=""><div><h3>にゃんパス</h3><p class="tag">ゲームで覚えるITパスポート</p></div></div>
-            <p class="desc">しゃべる猫ニャンと、ITパスポートに合格！ IPAの過去問とオリジナル解説、本番形式の模擬試験まで無料です。</p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6831887273" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="nyanpass/index.html">詳しく見る</a></div>
+        <article class="pan" id="st-nyanpass" role="tabpanel" aria-labelledby="tab-nyanpass">
+          <div class="pan-art">
+            <div class="frame"><img src="nyanpass/img/ensemble.webp" alt="にゃんパスの仲間たちが早押しクイズで盛り上がるイラスト" width="1200" height="670" style="object-position:50% 50%" loading="lazy"></div>
+            <div class="quiz" data-quiz="{&quot;kind&quot;: &quot;txt&quot;, &quot;items&quot;: [[&quot;CPU&quot;, &quot;IT用語&quot;, [&quot;計算する​頭脳&quot;, &quot;映す画面&quot;, &quot;ためる​電池&quot;], 0], [&quot;LAN&quot;, &quot;IT用語&quot;, [&quot;表計算の​関数&quot;, &quot;建物内の​通信網&quot;, &quot;電源の​形&quot;], 1], [&quot;DNS&quot;, &quot;IT用語&quot;, [&quot;写真の​形式&quot;, &quot;電池の​残量&quot;, &quot;名前と​住所の​台帳&quot;], 2]]}"><div class="q-see" aria-hidden="true"></div><div class="q-main"><p class="q-ask">この​言葉の​意味は？</p><div class="q-opts"></div></div></div>
+          </div>
+          <div class="pan-txt">
+            
+            <h3>にゃんパス</h3>
+            <p class="tag">ゲームで​覚える​ITパスポート</p>
+            <p class="desc">しゃべる​猫ニャンと、​合格へ。​2,000問以上の​過去問と、​本番形式の​模擬試験が​無料です。</p>
+            <p class="on">iPhone・iPad</p>
+            <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6831887273" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="nyanpass/index.html">くわしく​見る</a></div>
           </div>
         </article>
-      </div>
-
-      <div class="soon">
-        <p class="soon-title">Coming soon · 近日公開</p>
-        <div class="soon-list">
-          <!-- 近日公開の見本：配信が始まったら上の .tiles に「タイル」として移す -->
-          <a class="soon-card" href="nyankana/index.html" style="--c:#E6337A;text-decoration:none;color:inherit">
-            <img src="assets/img/nyankana-icon.png" alt="">
-            <span><b>にゃんカナ<span class="when">近日公開</span></b><small>海外の方向けの日本語学習ゲーム。ひらがな・カタカナから、日本を旅しながら楽しく覚えます。</small></span>
-          </a>
+        <article class="pan" id="st-nyankana" role="tabpanel" aria-labelledby="tab-nyankana">
+          <div class="pan-art">
+            <div class="frame"><img src="assets/img/home/stage_nyankana.webp" alt="鳥居の前に立つユイとソラと、浴衣のニャンのイラスト" width="1280" height="714" style="object-position:50% 100%" loading="lazy"></div>
+            <div class="quiz" data-quiz="{&quot;kind&quot;: &quot;txt&quot;, &quot;items&quot;: [[&quot;さくら&quot;, &quot;cherry blossom&quot;, [&quot;sakura&quot;, &quot;sakana&quot;, &quot;sukura&quot;], 0], [&quot;ねこ&quot;, &quot;cat&quot;, [&quot;nuko&quot;, &quot;neko&quot;, &quot;noko&quot;], 1], [&quot;すし&quot;, &quot;sushi&quot;, [&quot;soshi&quot;, &quot;susu&quot;, &quot;sushi&quot;], 2], [&quot;ラーメン&quot;, &quot;ramen&quot;, [&quot;rāmen&quot;, &quot;rāsen&quot;, &quot;nāmen&quot;], 0]]}"><div class="q-see" aria-hidden="true"></div><div class="q-main"><p class="q-ask">この​文字の​読み方は？</p><div class="q-opts"></div></div></div>
+          </div>
+          <div class="pan-txt">
+            
+            <h3>にゃんカナ</h3>
+            <p class="tag">旅しながら​覚える​日本語</p>
+            <p class="desc">海外の​方に​向けた、​日本語の​学習ゲーム。​ひらが​な・カタカナから、​日本各地を​めぐって​覚えます。</p>
+            <p class="on">iPhone・iPad</p>
+            <div class="acts "><a class="bt bt-main" href="nyankana/index.html">くわしく​見る</a><span class="soon">近日公開</span></div>
+          </div>
+        </article>
         </div>
       </div>
     </div>
+    <div class="rail" aria-labelledby="rail-h">
+      <h3 id="rail-h" class="wrap">中には、​こんな​ミニゲームが​入っています</h3>
+      <div class="rail-x" tabindex="0" role="region" aria-labelledby="rail-h">
+        <ul>
+          <li><a href="nyangul/index.html"><img src="assets/img/nyangul/game_speed.jpg" alt="" loading="lazy" width="560" height="336"><b>スピードクイズ</b><span>にゃんグル</span></a></li>
+          <li><a href="nyankana/index.html"><img src="assets/img/nyankana/game-sushi.jpg" alt="" loading="lazy" width="560" height="336"><b>回転ずし</b><span>にゃんカナ</span></a></li>
+          <li><a href="nyanpass/index.html"><img src="nyanpass/img/game_security.webp" alt="" loading="lazy" width="560" height="336"><b>セキュリティ防衛</b><span>にゃんパス</span></a></li>
+          <li><a href="nyangul/index.html"><img src="assets/img/nyangul/game_blocks.jpg" alt="" loading="lazy" width="560" height="336"><b>ハングル積み木</b><span>にゃんグル</span></a></li>
+          <li><a href="nyankana/index.html"><img src="assets/img/nyankana/game-ninja.jpg" alt="" loading="lazy" width="560" height="336"><b>手裏剣にんじゃ</b><span>にゃんカナ</span></a></li>
+          <li><a href="nyanpass/index.html"><img src="nyanpass/img/game_abbr.webp" alt="" loading="lazy" width="560" height="336"><b>略語バルーン</b><span>にゃんパス</span></a></li>
+          <li><a href="nyangul/index.html"><img src="assets/img/nyangul/game_balloon.jpg" alt="" loading="lazy" width="560" height="336"><b>バルーンキャッチ</b><span>にゃんグル</span></a></li>
+          <li><a href="nyankana/index.html"><img src="assets/img/nyankana/game-kingyo.jpg" alt="" loading="lazy" width="560" height="336"><b>金魚すくい</b><span>にゃんカナ</span></a></li>
+          <li><a href="nyanpass/index.html"><img src="nyanpass/img/game_sort.webp" alt="" loading="lazy" width="560" height="336"><b>3分野しわけ</b><span>にゃんパス</span></a></li>
+          <li><a href="nyangul/index.html"><img src="assets/img/nyangul/game_shop.jpg" alt="" loading="lazy" width="560" height="336"><b>トッポくんの屋台</b><span>にゃんグル</span></a></li>
+          <li><a href="nyankana/index.html"><img src="assets/img/nyankana/game-yabusame.jpg" alt="" loading="lazy" width="560" height="336"><b>やぶさめ</b><span>にゃんカナ</span></a></li>
+          <li><a href="nyanpass/index.html"><img src="nyanpass/img/game_survival.webp" alt="" loading="lazy" width="560" height="336"><b>過去問サバイバル</b><span>にゃんパス</span></a></li>
+          <li><a href="nyangul/index.html"><img src="assets/img/nyangul/game_typing.jpg" alt="" loading="lazy" width="560" height="336"><b>タイピングラッシュ</b><span>にゃんグル</span></a></li>
+          <li><a href="nyankana/index.html"><img src="assets/img/nyankana/game-shinkansen.jpg" alt="" loading="lazy" width="560" height="336"><b>新幹線レース</b><span>にゃんカナ</span></a></li>
+          <li><a href="nyanpass/index.html"><img src="nyanpass/img/game_order.webp" alt="" loading="lazy" width="560" height="336"><b>手順ならべ</b><span>にゃんパス</span></a></li>
+          <li><a href="nyangul/index.html"><img src="assets/img/nyangul/game_drama.jpg" alt="" loading="lazy" width="560" height="336"><b>ドラマ名セリフ劇場</b><span>にゃんグル</span></a></li>
+        </ul>
+      </div>
+    </div>
   </section>
 
-  <!-- ============ 02 ビジネス ============ -->
-  <section class="cat" id="business">
+  <section class="group" id="business">
     <div class="wrap">
-      <div class="cat-head">
-        <span class="no" aria-hidden="true">02</span>
-        <h2>ビジネス <small>Work</small></h2>
-        <p>名刺の整理から、手帳と議事録、PDFの直し、見積もりの計算まで。仕事の段取りを、すっと早くするアプリです。</p>
-      </div>
-
-      <div class="tiles">
-        <article class="tile" style="--c:#9A6B3F">
-          <a class="tile-media framed" href="daystitch/index.html"><span class="flag">👆 触れるデモ</span><img src="assets/img/daystitch/ipad-day.jpg" alt="iPad の Daystitch。ToDo・予定・手書き・議事録が並んだ実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/daystitch-icon.png" alt=""><div><h3>Daystitch</h3><p class="tag">Planner &amp; To-Do（デイステッチ）</p></div></div>
-            <p class="desc">会議を録音するだけで、AIが議事録に。予定・ToDo・手書きノート・習慣・天気まで、1冊にまとまる手帳アプリ。</p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li><li>Apple Watch</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6827145311" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="daystitch/index.html">詳しく見る</a></div>
-          </div>
+      <div class="head"><h2>ビジネス</h2><p>会議、​PDF、​名刺、​見積もり。​仕事の​段取りを、​すっと​早くします。</p></div>
+      <div class="apps two">
+        <article class="app" style="--c:#87582F">
+          <div class="scene sc-daystitch" role="img" aria-label="会議の録音が、議事録の3行にまとまるようす"><div class="ds-rec"><span class="dot"></span><span class="wave"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i><i style="--k:8"></i><i style="--k:9"></i><i style="--k:10"></i><i style="--k:11"></i><i style="--k:12"></i><i style="--k:13"></i><i style="--k:14"></i><i style="--k:15"></i><i style="--k:16"></i><i style="--k:17"></i><i style="--k:18"></i><i style="--k:19"></i><i style="--k:20"></i><i style="--k:21"></i></span><b>録音中</b></div><div class="ds-page"><h4>企画レビュー 議事録</h4><ul><li style="--k:0">発売日は12月5日に決定</li><li style="--k:1">SNS広告を先に始める</li><li style="--k:2">予算は前回より10%増</li></ul></div></div>
+          <div class="app-id"><img src="assets/img/home/icons/daystitch.webp" alt="" width="96" height="96"><div><h3>Daystitch</h3><p class="on">iPhone・iPad・Apple Watch</p></div></div>
+          <p class="tag">会議を​録音するだけで、​AIが​議事録に。</p>
+          <p class="desc">予定・ToDo・手書きノート・習慣まで、​1冊に​まとまる​手帳です。</p>
+          <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6827145311" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="daystitch/index.html">くわしく​見る</a></div>
         </article>
-        <article class="tile" style="--c:#C8282E">
-          <a class="tile-media" href="pdfriend/index.html"><span class="flag hot">NEW</span><img src="assets/img/pdfriend/ja-tile.jpg" alt="Mac の PDFriend。PDFの文字をその場で直している実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/pdfriend-icon.png" alt=""><div><h3>PDFriend</h3><p class="tag">PDFの編集・署名</p></div></div>
-            <p class="desc">PDFの文字を、<span class="nw">その場でそのまま</span>直せるPDFアプリ。<span class="nw">手書き・マーカー、</span><span class="nw">記入と署名、</span><span class="nw">ページの整理まで。</span></p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li><li>Mac</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6840377394" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="pdfriend/index.html">詳しく見る</a></div>
-          </div>
+        <article class="app" style="--c:#C2262C">
+          <div class="scene sc-pdfriend" role="img" aria-label="PDFの日付を書き直して、署名するようす"><div class="pf-page"><h4>新サービス企画書</h4><i class="l"></i><i class="l s"></i><p class="pf-line"><span>発売日</span><span class="pf-ed"><b class="old">12月5日</b><b class="new">12月24日</b></span></p><i class="l"></i><i class="l m"></i><div class="pf-sign"><span>署名</span><svg viewBox="0 0 200 60" aria-hidden="true"><path pathLength="1" d="M8 42C18 8 30 8 28 30S14 52 24 44S44 18 50 26S40 46 52 42S66 22 72 28S64 46 76 40S92 12 98 14S86 50 98 42S116 24 122 30S114 46 126 40S150 20 192 30"/></svg></div></div></div>
+          <div class="app-id"><img src="assets/img/home/icons/pdfriend.webp" alt="" width="96" height="96"><div><h3>PDFriend</h3><p class="on">iPhone・iPad・Mac</p></div></div>
+          <p class="tag">PDFの​文字を、​その​場で​直せる。</p>
+          <p class="desc">手書きと​マーカー、​記入と​署名、​ページの​整理も​できます。</p>
+          <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6840377394" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="pdfriend/index.html">くわしく​見る</a></div>
         </article>
-        <article class="tile" style="--c:#16305A">
-          <a class="tile-media" href="mupokecam/index.html"><span class="flag hot">NEW</span><img src="assets/img/mupokecam/ja-tile.jpg" alt="iPad と iPhone の ミュポケカム。名刺の詳細と、名刺を撮る画面の実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/mupokecam-icon.png" alt=""><div><h3>ミュポケカム</h3><p class="tag">名刺管理・両面スキャン</p></div></div>
-            <p class="desc">名刺を<span class="nw">撮るだけで、</span><span class="nw">名前・会社・電話を</span><span class="nw">自動で読み取り。</span><span class="nw">会社ごと・部署ごとに</span><span class="nw">まとまります。</span><span class="nw">シャッター音なしでも撮れます。</span></p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6841512181" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="mupokecam/index.html">詳しく見る</a></div>
-          </div>
+        <article class="app" style="--c:#16305A">
+          <div class="scene sc-mupokecam" role="img" aria-label="名刺を読み取って、名前・会社・電話が並ぶようす"><div class="mc-card"><b>茄子川 みのり</b><span>おなす商事 営業部</span><small>000-0000-0000</small><i class="scan"></i></div><dl class="mc-list"><div style="--k:0"><dt>名前</dt><dd>茄子川 みのり</dd></div><div style="--k:1"><dt>会社</dt><dd>おなす商事</dd></div><div style="--k:2"><dt>電話</dt><dd>000-0000-0000</dd></div></dl></div>
+          <div class="app-id"><img src="assets/img/home/icons/mupokecam.webp" alt="" width="96" height="96"><div><h3>ミュポケカム</h3><p class="on">iPhone・iPad</p></div></div>
+          <p class="tag">名刺を​撮るだけで、​自動で​整理。</p>
+          <p class="desc">名前・会社・電話を​読み取って、​会社ごとに​まとめます。</p>
+          <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6841512181" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="mupokecam/index.html">くわしく​見る</a></div>
         </article>
-        <article class="tile" style="--c:#FF9F0A">
-          <a class="tile-media" href="sidecalc/index.html"><span class="flag hot">NEW</span><img src="assets/img/sidecalc/tile.jpg" alt="iPad と iPhone の SideCalc。4つの電卓と、2段の電卓で見積もりを比べている実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/sidecalc-icon.png" alt=""><div><h3>SideCalc</h3><p class="tag">2つ並べて使える電卓</p></div></div>
-            <p class="desc">電卓を<span class="nw">2つ並べて、</span><span class="nw">見積もりの比較も</span><span class="nw">税込・税抜も</span><span class="nw">ひと目で。</span><span class="nw">ホーム画面の</span><span class="nw">ウィジェットでも計算できます。</span></p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6842263659" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="sidecalc/index.html">詳しく見る</a></div>
-          </div>
+        <article class="app" style="--c:#232228">
+          <div class="scene sc-sidecalc"><div class="calc" data-calc="a"><p><span>A社</span><output>0</output></p><div class="keys"><button type="button" tabindex="-1" data-k="7">7</button><button type="button" tabindex="-1" data-k="8">8</button><button type="button" tabindex="-1" data-k="9">9</button><button type="button" tabindex="-1" data-k="÷" class=op>÷</button><button type="button" tabindex="-1" data-k="4">4</button><button type="button" tabindex="-1" data-k="5">5</button><button type="button" tabindex="-1" data-k="6">6</button><button type="button" tabindex="-1" data-k="×" class=op>×</button><button type="button" tabindex="-1" data-k="1">1</button><button type="button" tabindex="-1" data-k="2">2</button><button type="button" tabindex="-1" data-k="3">3</button><button type="button" tabindex="-1" data-k="−" class=op>−</button><button type="button" tabindex="-1" data-k="AC">AC</button><button type="button" tabindex="-1" data-k="0">0</button><button type="button" tabindex="-1" data-k="=" class=op>=</button><button type="button" tabindex="-1" data-k="+" class=op>+</button></div></div><div class="calc" data-calc="b"><p><span>B社</span><output>0</output></p><div class="keys"><button type="button" tabindex="-1" data-k="7">7</button><button type="button" tabindex="-1" data-k="8">8</button><button type="button" tabindex="-1" data-k="9">9</button><button type="button" tabindex="-1" data-k="÷" class=op>÷</button><button type="button" tabindex="-1" data-k="4">4</button><button type="button" tabindex="-1" data-k="5">5</button><button type="button" tabindex="-1" data-k="6">6</button><button type="button" tabindex="-1" data-k="×" class=op>×</button><button type="button" tabindex="-1" data-k="1">1</button><button type="button" tabindex="-1" data-k="2">2</button><button type="button" tabindex="-1" data-k="3">3</button><button type="button" tabindex="-1" data-k="−" class=op>−</button><button type="button" tabindex="-1" data-k="AC">AC</button><button type="button" tabindex="-1" data-k="0">0</button><button type="button" tabindex="-1" data-k="=" class=op>=</button><button type="button" tabindex="-1" data-k="+" class=op>+</button></div></div></div>
+          <p class="hint">押すと、​本当に​計算できます</p><div class="app-id"><img src="assets/img/home/icons/sidecalc.webp" alt="" width="96" height="96"><div><h3>SideCalc</h3><p class="on">iPhone・iPad</p></div></div>
+          <p class="tag">電卓を、​2つ​並べて​使える。</p>
+          <p class="desc">見積もりの​比較も、​税込・税抜も​ひと目で。​ウィジェットでも​計算できます。</p>
+          <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6842263659" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="sidecalc/index.html">くわしく​見る</a></div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ============ 03 ツール ============ -->
-  <section class="cat" id="tools">
+  <section class="group alt" id="tools">
     <div class="wrap">
-      <div class="cat-head">
-        <span class="no" aria-hidden="true">03</span>
-        <h2>ツール <small>Tools</small></h2>
-        <p>身だしなみ、ファイルの整理、本やトレカの取り込み、旅先の会話、うちの子の写真まで。毎日開く道具だから、すぐ起動して迷わず使えることを大切にしています。</p>
-      </div>
-
-      <div class="tiles">
-        <article class="tile" style="--c:#B08D57">
-          <a class="tile-media" href="glowmirror/index.html" style="background:radial-gradient(ellipse at 50% 40%, #FFFFFF 0%, #F7F0E4 45%, #E6D6BB 100%)"><span class="flag">🪞 ブラウザで試せる</span><img src="assets/img/glowmirror/ja-ipad-mirror.jpg" alt="iPadのグロウミラー。4Kの鏡に口紅を塗る女性が映った実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/glowmirror-icon.png" alt=""><div><h3>グロウミラー</h3><p class="tag">すぐ起動、4K高画質ミラー</p></div></div>
-            <p class="desc">出かける前や会議の前に、身だしなみをさっと確認。触れても誤作動しない鏡と、後ろ姿まで見える10秒動画。</p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li><li>Mac</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6830239432" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="glowmirror/index.html">詳しく見る</a></div>
-          </div>
+      <div class="head"><h2>ツール</h2><p>すぐ​起動して、​迷わず​使える。​毎日​ひらく​道具です。</p></div>
+      <div class="apps three">
+        <article class="app" style="--c:#A88452">
+          <div class="scene sc-glowmirror"><img class="gm" src="assets/img/home/mirror.webp" alt="" loading="lazy" width="1100" height="655"><label class="gm-z"><output>1.0×</output><input type="range" min="1" max="4" step="0.01" value="1" aria-label="鏡を拡大する"></label></div>
+          <p class="hint">つまみを​動かすと、​拡大します</p><div class="app-id"><img src="assets/img/home/icons/glowmirror.webp" alt="" width="96" height="96"><div><h3>グロウミラー</h3><p class="on">iPhone・iPad・Mac</p></div></div>
+          <p class="tag">すぐ​起動する、​4Kの鏡。</p>
+          <p class="desc">最大10倍の​ズームと、​後ろ姿まで​見える​10秒動画。</p>
+          <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6830239432" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="glowmirror/index.html">くわしく​見る</a></div>
         </article>
-        <article class="tile" style="--c:#2F6FD6">
-          <a class="tile-media" href="archivo/index.html"><span class="flag hot">NEW</span><img src="assets/img/archivo/ja-mac-1.jpg" alt="Mac の Archivo。ZIPの中身を一覧で見ている実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/archivo-icon.png" alt=""><div><h3>Archivo</h3><p class="tag">解凍・圧縮 ZIP RAR 7z</p></div></div>
-            <p class="desc">ZIP・RAR・7zを、タップで解凍。<span class="nw">パスワード付きのファイル</span>も開けて、作れます。中の画像や動画も、そのまま見られます。</p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li><li>Mac</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6840046088" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="archivo/index.html">詳しく見る</a></div>
-          </div>
+        <article class="app" style="--c:#17101C">
+          <div class="scene sc-biasboard"><canvas class="led" aria-hidden="true"></canvas><label class="led-in"><span>好きな言葉を流せます</span><input type="text" maxlength="24" placeholder="ここに入れてください" enterkeyhint="done" autocomplete="off"></label></div>
+          <div class="app-id"><img src="assets/img/home/icons/biasboard.webp" alt="" width="96" height="96"><div><h3>BiasBoard</h3><p class="on">iPhone・iPad</p></div></div>
+          <p class="tag">推しに​届ける、​LED掲示板。</p>
+          <p class="desc">スマホを​並べて、​友だちと​そろえて​流せます。</p>
+          <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6842716317" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="biasboard/index.html">くわしく​見る</a></div>
         </article>
-        <article class="tile" style="--c:#5A5550">
-          <a class="tile-media" href="mekuriscan/index.html"><span class="flag hot">NEW</span><img src="assets/img/mekuriscan/ja-tile.jpg" alt="iPad の Mekuri Scan。トレカの一覧と、漫画・雑誌の本棚の実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/mekuriscan-icon.png" alt=""><div><h3>Mekuri Scan</h3><p class="tag">トレカ・漫画のスキャナー</p></div></div>
-            <p class="desc">トレカは<span class="nw">表と裏で1枚に</span>、漫画や雑誌は<span class="nw">めくって1冊に</span>。撮ってきれいに整理できて、<span class="nw">読書ビュワー</span>としても使えます。</p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li><li>Mac</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6830664832" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="mekuriscan/index.html">詳しく見る</a></div>
-          </div>
+        <article class="app" style="--c:#0B7763">
+          <div class="scene sc-misete" role="img" aria-label="同じ質問が、いろいろな言語に変わるようす"><div class="ms"><p class="me">トイレはどこですか？</p><p class="you"><span lang="">English</span><b>Where is the restroom?</b></p></div></div>
+          <div class="app-id"><img src="assets/img/home/icons/misete.webp" alt="" width="96" height="96"><div><h3>Misete</h3><p class="on">iPhone・iPad</p></div></div>
+          <p class="tag">言葉が​通じなくても、​見せるだけ。</p>
+          <p class="desc">旅の​200フレーズを、​11言語と​声で。​オフラインで​使えます。</p>
+          <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6841422170" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="misete/index.html">くわしく​見る</a></div>
         </article>
-        <article class="tile" style="--c:#0E8C74">
-          <a class="tile-media" href="misete/index.html"><span class="flag hot">NEW</span><img src="assets/img/misete/ja-tile.jpg" alt="iPad の Misete。場面ごとのフレーズと、流れで使う会話が並んだ実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/misete-icon.png" alt=""><div><h3>Misete</h3><p class="tag">指差し旅行会話（ミセテ）</p></div></div>
-            <p class="desc">言葉が通じなくても、<span class="nw">画面を見せるだけ。</span><span class="nw">旅でよく使う200のフレーズを、</span><span class="nw">11言語と声で。</span><span class="nw">オフラインで使えます。</span></p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6841422170" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="misete/index.html">詳しく見る</a></div>
-          </div>
+        <article class="app" style="--c:#3E3A36">
+          <div class="scene sc-mekuriscan" role="img" aria-label="トレカが表と裏にめくれるようす"><div class="mk" style="--k:0"><div><img src="assets/img/home/card_phoenix.webp" alt="" loading="lazy" width="320" height="452"><span class="back"></span></div></div><div class="mk" style="--k:1"><div><img src="assets/img/home/card_idol.webp" alt="" loading="lazy" width="320" height="452"><span class="back"></span></div></div><div class="mk" style="--k:2"><div><img src="assets/img/home/card_fantasy.webp" alt="" loading="lazy" width="320" height="452"><span class="back"></span></div></div></div>
+          <div class="app-id"><img src="assets/img/home/icons/mekuriscan.webp" alt="" width="96" height="96"><div><h3>Mekuri Scan</h3><p class="on">iPhone・iPad・Mac</p></div></div>
+          <p class="tag">トレカは​表と​裏で​1枚に。​漫画は​1冊に。</p>
+          <p class="desc">撮ってきれいに​整理して、​そのまま​読めます。</p>
+          <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6830664832" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="mekuriscan/index.html">くわしく​見る</a></div>
         </article>
-        <article class="tile" style="--c:#C8641C">
-          <a class="tile-media" href="dearlens/index.html"><span class="flag hot">NEW</span><img src="assets/img/dearlens/ja-tile.jpg" alt="iPad と iPhone の ディアレンズ。眠る子犬を写した消音カメラと、うちの子アルバムの実際の画面"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/dearlens-icon.png" alt=""><div><h3>ディアレンズ</h3><p class="tag">消音カメラ・隠しアルバム</p></div></div>
-            <p class="desc">寝ている子を、<span class="nw">起こさない。</span><span class="nw">シャッター音なしで撮って、</span><span class="nw">「写真」アプリに出ない</span><span class="nw">うちの子アルバムへ。</span></p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6841520517" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="dearlens/index.html">詳しく見る</a></div>
-          </div>
+        <article class="app" style="--c:#B95A17">
+          <div class="scene sc-dearlens" role="img" aria-label="眠る猫と犬を、音を立てずに撮るようす"><div class="dl"><img class="a" src="assets/img/home/cat.webp" alt="" loading="lazy" width="318" height="470"><img class="b" src="assets/img/home/puppy.webp" alt="" loading="lazy" width="700" height="583"><i class="vf"></i><i class="sh"></i></div><div class="dl-al"><img src="assets/img/home/cat.webp" alt="" loading="lazy" width="318" height="470"><img src="assets/img/home/puppy.webp" alt="" loading="lazy" width="700" height="583"></div><p class="dl-m"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Zm12.5 0 5 6m0-6-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>無音</p></div>
+          <div class="app-id"><img src="assets/img/home/icons/dearlens.webp" alt="" width="96" height="96"><div><h3>ディアレンズ</h3><p class="on">iPhone・iPad</p></div></div>
+          <p class="tag">寝ている​子を、​起こさない​カメラ。</p>
+          <p class="desc">シャッター音なしで​撮って、​うちの子アルバムへ。</p>
+          <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6841520517" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="dearlens/index.html">くわしく​見る</a></div>
         </article>
-        <article class="tile" style="--c:#FF3D8B">
-          <a class="tile-media" href="biasboard/index.html"><span class="flag hot">NEW</span><img src="assets/img/biasboard/tile.jpg" alt="コンサート会場で、3人のスマホを並べて WE LOVE YOU と流している BiasBoard の使用イメージ"></a>
-          <div class="tile-body">
-            <div class="tile-id"><img src="assets/img/biasboard-icon.png" alt=""><div><h3>BiasBoard</h3><p class="tag">コンサート用LED掲示板</p></div></div>
-            <p class="desc">推しへの<span class="nw">メッセージを、</span><span class="nw">スマホやiPadの</span><span class="nw">LED掲示板で。</span><span class="nw">友だちと</span><span class="nw">そろえて流せます。</span></p>
-            <ul class="chips"><li class="st">配信中</li><li>iPhone</li><li>iPad</li></ul>
-            <div class="tile-cta"><a class="btn btn-primary" href="https://apps.apple.com/jp/app/id6842716317" rel="noopener" target="_blank">App Store</a><a class="btn btn-ghost" href="biasboard/index.html">詳しく見る</a></div>
-          </div>
+        <article class="app" style="--c:#1C5BD0">
+          <div class="scene sc-archivo" role="img" aria-label="ZIPから4つのファイルが出てくるようす"><div class="ar"><span class="file f-jpg" style="--k:0"><b>JPG</b>写真</span><span class="file f-mp4" style="--k:1"><b>MP4</b>動画</span><span class="file f-pdf" style="--k:2"><b>PDF</b>企画書</span><span class="file f-txt" style="--k:3"><b>TXT</b>メモ</span><span class="zip"><b>ZIP</b><i></i></span></div></div>
+          <div class="app-id"><img src="assets/img/home/icons/archivo.webp" alt="" width="96" height="96"><div><h3>Archivo</h3><p class="on">iPhone・iPad・Mac</p></div></div>
+          <p class="tag">ZIP・RAR・7zを、​タップで​解凍。</p>
+          <p class="desc">パスワード付きの​ファイルも​開けて、​作れます。</p>
+          <div class="acts "><a class="bt bt-main" href="https://apps.apple.com/jp/app/id6840046088" target="_blank" rel="noopener">App Store</a><a class="bt bt-sub" href="archivo/index.html">くわしく​見る</a></div>
         </article>
       </div>
     </div>
   </section>
 
-
-  <!-- about -->
-  <section class="h-about" id="about">
+  <section class="news" id="news">
     <div class="wrap">
-      <div class="section-head">
-        <p class="label">About</p>
-        <h2>Oh!nasu Works について</h2>
-        <p>企画・デザイン・開発まで、ひとりで手がける小さなアプリスタジオです。夢中になれる学習ゲームも、毎日の仕事を助ける道具も。「自分がほしい」と思えるものだけを、時間をかけて形にしています。</p>
-      </div>
-      <div class="values">
-        <div class="value">
-          <p class="catno">01</p>
-          <h3><span class="phr">ひらいた瞬間に、</span><span class="phr">わくわくを</span></h3>
-          <p>学習ゲームにはポップな絵と音楽を、<span class="nw">ビジネス・ツール</span>には落ち着いた使いやすさを。アプリごとに、見た目と音まで作り込んでいます。</p>
-        </div>
-        <div class="value">
-          <p class="catno">02</p>
-          <h3><span class="phr">正直に、</span><span class="phr">わかりやすく</span></h3>
-          <p>できないことは書かず、料金は最初にはっきりと。無料で中身を確かめてから選べます。広告が出るアプリは、買い切りで広告を消せます。</p>
-        </div>
-        <div class="value">
-          <p class="catno">03</p>
-          <h3><span class="phr">公開してからが、</span><span class="phr">本番</span></h3>
-          <p>いただいた声をもとに、アップデートで機能やお話を少しずつ増やしていきます。長く使えて、長く遊べるアプリに育てていきます。</p>
-        </div>
-      </div>
+      <h2>お知らせ</h2>
+      <ul>
+          <li data-until=2026-12-26><a href="nyanglish/index.html"><img src="assets/img/home/icons/nyanglish.webp" alt="" width="96" height="96" loading="lazy"><time class="now">開催中</time><span>に​ゃんグリッシュの​プレミアムが​半額です。​12月26日まで。</span></a></li>
+          <li><a href="nyankana/index.html"><img src="assets/img/home/icons/nyankana.webp" alt="" width="96" height="96" loading="lazy"><time datetime="2026-12-13">2026.12.13</time><span>に​ゃんカナの​紹介ページを​公開しました。</span></a></li>
+          <li><a href="mupokecam/index.html"><img src="assets/img/home/icons/mupokecam.webp" alt="" width="96" height="96" loading="lazy"><time datetime="2026-12-08">2026.12.08</time><span>ミュポケカムの​配信が​始まりました。</span></a></li>
+          <li><a href="biasboard/index.html"><img src="assets/img/home/icons/biasboard.webp" alt="" width="96" height="96" loading="lazy"><time datetime="2026-12-05">2026.12.05</time><span>BiasBoardの​配信が​始まりました。</span></a></li>
+          <li><a href="misete/index.html"><img src="assets/img/home/icons/misete.webp" alt="" width="96" height="96" loading="lazy"><time datetime="2026-12-04">2026.12.04</time><span>Misete、​ディアレンズ、​SideCalcの​配信が​始まりました。</span></a></li>
+          <li><a href="pdfriend/index.html"><img src="assets/img/home/icons/pdfriend.webp" alt="" width="96" height="96" loading="lazy"><time datetime="2026-12-01">2026.12.01</time><span>PDFriend、​Archivo、​Mekuri Scanの​配信が​始まりました。</span></a></li>
+      </ul>
     </div>
   </section>
 
-  <!-- contact -->
-  <section class="section" id="contact" style="padding-top: 0">
+  <section class="about" id="about">
+    <div class="about-v"><video src="assets/media/studio-hero.mp4" poster="assets/img/studio-hero.jpg" muted loop playsinline preload="none" aria-label="机の上のナスと手帳とコーヒー"></video></div>
+    <div class="about-t">
+      <h2>ひとりで、​つくっています。</h2>
+      <p>Oh!nasu Works​（おなすワークス）は、​企画・デザイン・開発まで、​ひとりで​手がける​小さな​アプリスタジオです。​「自分が​ほしい」と​思える​ものだけを、​時間を​かけて​形に​しています。</p>
+      <p>できない​ことは​書かず、​料金は​最初にはっきりと。​公開した​あとも、​いただいた​声を​もとに​育てていきます。</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
     <div class="wrap">
-      <div class="section-head">
-        <p class="label">Contact</p>
-        <h2>お問い合わせ</h2>
-        <p>アプリのご質問・不具合のご報告・ご要望は、メールでお送りください。「こんなアプリがほしい」という声も大歓迎です。</p>
-      </div>
-      <div class="contact-box">
-        <span class="mail" id="mail" data-mail="ohnasu.works@gmail.com">ohnasu.works@gmail.com</span>
-        <button class="btn btn-ghost copy" id="copyMail" type="button">アドレスをコピー</button>
-      </div>
+      <h2>お問い合わせ</h2>
+      <p>ご質問、​不具合の​ご報告、​「こんな​アプリが​ほしい」と​いう​声も、​メールで​お送りください。</p>
+      <div class="mailrow"><a class="mail" id="mail" href="mailto:ohnasu.works@gmail.com">ohnasu.works@gmail.com</a><button class="bt bt-sub" id="copyMail" type="button">アドレスをコピー</button></div>
     </div>
   </section>
 </main>
 
-<footer class="site-footer foot-cats">
+<footer class="foot">
   <div class="wrap">
-    <div class="brandcell"><b>Oh!nasu Works</b><span>© 2026 Oh!nasu Works</span></div>
-    <nav class="grp learn" aria-label="学習ゲーム">
-      <p>学習ゲーム</p>
-      <div class="apps">
-        <div><span>にゃんグリッシュ</span><a href="nyanglish/index.html">紹介</a><a href="nyanglish/support.html">サポート</a><a href="nyanglish/privacy.html">プライバシー</a></div>
-        <div><span>にゃんグル</span><a href="nyangul/index.html">紹介</a><a href="nyangul/support.html">サポート</a><a href="nyangul/privacy.html">プライバシー</a></div>
-        <div><span>にゃんパス</span><a href="nyanpass/index.html">紹介</a><a href="nyanpass/support.html">サポート</a><a href="nyanpass/privacy.html">プライバシー</a></div>
-        <div><span>にゃんカナ</span><a href="nyankana/index.html">紹介</a><a href="nyankana/support.html">サポート</a><a href="nyankana/privacy.html">プライバシー</a></div>
-      </div>
-    </nav>
-    <nav class="grp biz" aria-label="ビジネス">
-      <p>ビジネス</p>
-      <div class="apps">
-        <div><span>Daystitch</span><a href="daystitch/index.html">紹介</a><a href="daystitch/support.html">サポート</a><a href="daystitch/privacy.html">プライバシー</a></div>
-        <div><span>PDFriend</span><a href="pdfriend/index.html">紹介</a><a href="pdfriend/support.html">サポート</a><a href="pdfriend/privacy.html">プライバシー</a></div>
-        <div><span>ミュポケカム</span><a href="mupokecam/index.html">紹介</a><a href="mupokecam/support.html">サポート</a><a href="mupokecam/privacy.html">プライバシー</a></div>
-        <div><span>SideCalc</span><a href="sidecalc/index.html">紹介</a><a href="sidecalc/support.html">サポート</a><a href="sidecalc/privacy.html">プライバシー</a></div>
-      </div>
-    </nav>
-    <nav class="grp tool" aria-label="ツール">
-      <p>ツール</p>
-      <div class="apps">
-        <div><span>グロウミラー</span><a href="glowmirror/index.html">紹介</a><a href="glowmirror/support.html">サポート</a><a href="glowmirror/privacy.html">プライバシー</a></div>
-        <div><span>Archivo</span><a href="archivo/index.html">紹介</a><a href="archivo/support.html">サポート</a><a href="archivo/privacy.html">プライバシー</a></div>
-        <div><span>Mekuri Scan</span><a href="mekuriscan/index.html">紹介</a><a href="mekuriscan/support.html">サポート</a><a href="mekuriscan/privacy.html">プライバシー</a></div>
-        <div><span>Misete</span><a href="misete/index.html">紹介</a><a href="misete/support.html">サポート</a><a href="misete/privacy.html">プライバシー</a></div>
-        <div><span>ディアレンズ</span><a href="dearlens/index.html">紹介</a><a href="dearlens/support.html">サポート</a><a href="dearlens/privacy.html">プライバシー</a></div>
-        <div><span>BiasBoard</span><a href="biasboard/index.html">紹介</a><a href="biasboard/support.html">サポート</a><a href="biasboard/privacy.html">プライバシー</a></div>
-      </div>
-    </nav>
-    <nav class="grp more" aria-label="そのほか">
-      <p>そのほか</p>
-      <a href="#contact">お問い合わせ</a>
-      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">利用規約</a>
-      <a href="en/index.html" lang="en">English</a>
-    </nav>
+    <h2 class="vh">アプリ一覧</h2>
+    <div class="index">
+        <section>
+          <h3>学習ゲーム</h3>
+          <ul>
+            <li><a class="n" href="nyanglish/index.html"><img src="assets/img/home/icons/nyanglish.webp" alt="" width="96" height="96" loading="lazy">にゃんグリッシュ</a><a href="nyanglish/support.html">サポート</a><a href="nyanglish/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="nyangul/index.html"><img src="assets/img/home/icons/nyangul.webp" alt="" width="96" height="96" loading="lazy">にゃんグル</a><a href="nyangul/support.html">サポート</a><a href="nyangul/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="nyanpass/index.html"><img src="assets/img/home/icons/nyanpass.webp" alt="" width="96" height="96" loading="lazy">にゃんパス</a><a href="nyanpass/support.html">サポート</a><a href="nyanpass/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="nyankana/index.html"><img src="assets/img/home/icons/nyankana.webp" alt="" width="96" height="96" loading="lazy">にゃんカナ</a><a href="nyankana/support.html">サポート</a><a href="nyankana/privacy.html">プライバシー</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>ビジネス</h3>
+          <ul>
+            <li><a class="n" href="daystitch/index.html"><img src="assets/img/home/icons/daystitch.webp" alt="" width="96" height="96" loading="lazy">Daystitch</a><a href="daystitch/support.html">サポート</a><a href="daystitch/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="pdfriend/index.html"><img src="assets/img/home/icons/pdfriend.webp" alt="" width="96" height="96" loading="lazy">PDFriend</a><a href="pdfriend/support.html">サポート</a><a href="pdfriend/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="mupokecam/index.html"><img src="assets/img/home/icons/mupokecam.webp" alt="" width="96" height="96" loading="lazy">ミュポケカム</a><a href="mupokecam/support.html">サポート</a><a href="mupokecam/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="sidecalc/index.html"><img src="assets/img/home/icons/sidecalc.webp" alt="" width="96" height="96" loading="lazy">SideCalc</a><a href="sidecalc/support.html">サポート</a><a href="sidecalc/privacy.html">プライバシー</a></li>
+          </ul>
+        </section>
+        <section>
+          <h3>ツール</h3>
+          <ul>
+            <li><a class="n" href="glowmirror/index.html"><img src="assets/img/home/icons/glowmirror.webp" alt="" width="96" height="96" loading="lazy">グロウミラー</a><a href="glowmirror/support.html">サポート</a><a href="glowmirror/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="biasboard/index.html"><img src="assets/img/home/icons/biasboard.webp" alt="" width="96" height="96" loading="lazy">BiasBoard</a><a href="biasboard/support.html">サポート</a><a href="biasboard/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="misete/index.html"><img src="assets/img/home/icons/misete.webp" alt="" width="96" height="96" loading="lazy">Misete</a><a href="misete/support.html">サポート</a><a href="misete/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="mekuriscan/index.html"><img src="assets/img/home/icons/mekuriscan.webp" alt="" width="96" height="96" loading="lazy">Mekuri Scan</a><a href="mekuriscan/support.html">サポート</a><a href="mekuriscan/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="dearlens/index.html"><img src="assets/img/home/icons/dearlens.webp" alt="" width="96" height="96" loading="lazy">ディアレンズ</a><a href="dearlens/support.html">サポート</a><a href="dearlens/privacy.html">プライバシー</a></li>
+            <li><a class="n" href="archivo/index.html"><img src="assets/img/home/icons/archivo.webp" alt="" width="96" height="96" loading="lazy">Archivo</a><a href="archivo/support.html">サポート</a><a href="archivo/privacy.html">プライバシー</a></li>
+          </ul>
+        </section>
+    </div>
+    <p class="base"><span>© 2026 Oh!nasu Works</span><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">利用規約</a><a href="en/index.html" lang="en">English</a></p>
   </div>
 </footer>
-
-<script>
-  (function () {
-    /* カテゴリの絞りこみ */
-    var body = document.body;
-    var btns = document.querySelectorAll('.seg button');
-    function setFilter(f, scroll) {
-      body.setAttribute('data-filter', f);
-      btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.f === f ? 'true' : 'false'); });
-      if (scroll) {
-        var target = document.getElementById({learn:'learn', biz:'business', tool:'tools', all:'learn'}[f] || 'learn');
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    }
-    btns.forEach(function (b) { b.addEventListener('click', function () { setFilter(b.dataset.f, true); }); });
-    document.querySelectorAll('[data-go]').forEach(function (a) {
-      a.addEventListener('click', function (e) { e.preventDefault(); setFilter(a.dataset.go, true); });
-    });
-    if (location.hash === '#learn') setFilter('learn');
-    if (location.hash === '#business') setFilter('biz');
-    if (location.hash === '#tools') setFilter('tool');
-    document.querySelectorAll('.nav a[href="#learn"], .nav a[href="#business"], .nav a[href="#tools"]').forEach(function (a) {
-      a.addEventListener('click', function (e) { e.preventDefault(); setFilter({'#learn':'learn','#business':'biz','#tools':'tool'}[a.getAttribute('href')], true); });
-    });
-
-    /* セールなど期限つきの表示は、期限の次の日（日本時間）から自動で消す */
-    var now = Date.now();
-    document.querySelectorAll('[data-until]').forEach(function (el) {
-      var end = Date.parse(el.getAttribute('data-until') + 'T23:59:59+09:00');
-      if (!isNaN(end) && now > end) el.hidden = true;
-    });
-
-    /* メールアドレスのコピー */
-    var btn = document.getElementById('copyMail');
-    var mail = document.getElementById('mail');
-    if (!btn || !mail) return;
-    var address = mail.getAttribute('data-mail');
-    btn.addEventListener('click', function () {
-      var done = function () { btn.textContent = 'コピーしました'; setTimeout(function () { btn.textContent = 'アドレスをコピー'; }, 1800); };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(address).then(done, selectText);
-      } else { selectText(); }
-    });
-    function selectText() { var r = document.createRange(); r.selectNodeContents(mail); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
-  })();
-</script>
+<script type="application/json" id="str">{"ok": "正解！", "ng": "おしい！", "stop": "動きを止める", "go": "動かす", "copied": "コピーしました", "copy": "アドレスをコピー", "menu": "メニュー", "close": "閉じる", "langs": [["English", "Where is the restroom?"], ["한국어", "화장실이 어디예요?"], ["简体中文", "洗手间在哪里？"], ["繁體中文", "洗手間在哪裡？"], ["ไทย", "ห้องน้ำอยู่ที่ไหน"], ["Tiếng Việt", "Nhà vệ sinh ở đâu?"], ["Bahasa Indonesia", "Toilet di mana?"], ["Español", "¿Dónde está el baño?"], ["Français", "Où sont les toilettes ?"], ["Deutsch", "Wo ist die Toilette?"]], "led": ["사랑해 ♥", "こっち見て！", "WE LOVE YOU", "ずっと応援してる"]}</script>
+<script src="assets/home.js?v=5" defer></script>
 </body>
 </html>
