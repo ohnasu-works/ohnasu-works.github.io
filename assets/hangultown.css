@@ -1,0 +1,66 @@
+/* ことばの街 / Hangul Town：サポートと プライバシーポリシーの ページ（site.css の あとに 読む） */
+.ht { --accent: #1F6B4C; --brand: #B4552B; --card: #FFF8EC; --cardline: #F0DDBD; --chip: #FFFFFF; font-size: 17px; }
+@media (prefers-color-scheme: dark) { .ht { --accent: #8ED2B0; --brand: #F0A47C; --card: #26211B; --cardline: #4A3F31; --chip: #332C24; } }
+.ht .nav { font-size: 16px; }
+.ht .nav a[aria-current] { color: var(--ink); font-weight: 700; }
+.ht .brand small { font-size: 15px; letter-spacing: 0; }
+.ht .doc { padding-block: clamp(20px, 4vw, 44px) clamp(44px, 7vw, 80px); }
+.ht .doc h1 { font-family: var(--font-body); font-weight: 700; font-size: clamp(26px, 4.4vw, 36px); margin-top: 26px; }
+.ht .doc .updated { font-size: 16px; }
+.ht .doc h2 { font-size: 23px; font-weight: 700; margin-top: 48px; padding-top: 0; border-top: 0; }
+.ht .doc h3 { font-size: 18px; font-weight: 700; margin-top: 26px; }
+.ht p, .ht li, .ht .q, .ht td, .ht .card h3 { text-wrap: pretty; }
+.ht-hero { display: block; width: 100%; height: auto; aspect-ratio: 1520 / 560; object-fit: cover; border-radius: 22px; }
+.ht .ko { font-weight: 700; white-space: nowrap; }
+
+.ht .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
+.ht .card { display: flex; gap: 14px; align-items: flex-start; background: var(--card); border: 1px solid var(--cardline); border-radius: 18px; padding: 16px; }
+.ht .card img { flex: none; width: 64px; height: 64px; }
+.ht .card h3 { margin-top: 2px; }
+.ht .card p { margin-top: 4px; line-height: 1.7; }
+
+.ht .path { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.ht .leg { display: inline-flex; align-items: center; gap: 8px; }
+.ht .step { display: inline-flex; align-items: center; gap: 8px; background: var(--chip); border: 2px solid var(--cardline); border-radius: 14px; padding: 6px 12px; line-height: 1.35; }
+.ht .step img { width: 34px; height: 34px; flex: none; }
+.ht .step .ko { display: block; }
+.ht .step i { display: block; font-style: normal; font-size: 15px; color: var(--muted); }
+.ht .arw { color: var(--brand); font-weight: 700; font-size: 22px; line-height: 1; }
+
+.ht .faq { margin-top: 14px; display: grid; gap: 10px; }
+.ht .faq details { background: var(--card); border: 1px solid var(--cardline); border-radius: 16px; padding: 0; }
+.ht .faq summary { align-items: center; justify-content: flex-start; gap: 12px; padding: 12px 16px; min-height: 60px; line-height: 1.5; }
+.ht .faq summary img { width: 40px; height: 40px; flex: none; }
+.ht .faq summary .q { flex: 1; }
+.ht .faq summary::after { font-size: 24px; line-height: 1; }
+.ht .faq .a { padding: 0 16px 18px; }
+.ht .faq details p { color: var(--ink); }
+.ht .faq .a > :first-child { margin-top: 2px; }
+
+.ht .tbl { width: 100%; border-collapse: collapse; margin-top: 18px; line-height: 1.6; }
+.ht .tbl th, .ht .tbl td { text-align: left; vertical-align: top; padding: 14px 12px; border-bottom: 1px solid var(--cardline); }
+.ht .tbl thead th { color: var(--muted); font-weight: 700; padding-block: 8px; }
+.ht .tbl tbody th { font-weight: 700; width: 38%; }
+.ht .tbl tbody th img { width: 40px; height: 40px; float: left; margin: 0 10px 4px 0; }
+.ht .tbl tbody th span { display: block; overflow: hidden; }
+
+.ht-note, .ht .contact { background: var(--card); border: 2px solid var(--cardline); border-radius: 18px; padding: 16px 18px; margin-top: 18px; }
+.ht-note { display: flex; gap: 14px; align-items: center; }
+.ht-note img { width: 52px; height: 52px; flex: none; }
+.ht-note p { margin-top: 0 !important; font-size: 17px; }
+.ht .contact p:first-child { margin-top: 0; }
+.ht .mail { font-size: clamp(18px, 3vw, 23px); margin-top: 8px; }
+.ht .site-footer { font-size: 15px; }
+
+@media (max-width: 640px) {
+  .ht .site-header .wrap { flex-wrap: wrap; row-gap: 4px; padding-block: 10px; }
+  .ht .nav { gap: 18px; font-size: 16px; }
+  .ht .cards { grid-template-columns: 1fr; }
+  .ht .tbl thead { display: none; }
+  .ht .tbl, .ht .tbl tbody, .ht .tbl tr, .ht .tbl th, .ht .tbl td { display: block; width: auto; }
+  .ht .tbl tr { background: var(--card); border: 1px solid var(--cardline); border-radius: 16px; padding: 14px 16px; margin-top: 12px; }
+  .ht .tbl tbody th, .ht .tbl td { width: auto; padding: 0; border: 0; }
+  .ht .tbl tbody th { min-height: 44px; }
+  .ht .tbl td { margin-top: 10px; clear: left; }
+  .ht .tbl td::before { content: attr(data-th); display: block; color: var(--muted); font-size: 15px; }
+}
