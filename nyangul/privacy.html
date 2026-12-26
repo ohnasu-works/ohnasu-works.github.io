@@ -17,6 +17,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=DM+Mono:wght@400&family=Shippori+Mincho:wght@700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+<style>
+/* 幅の狭いスマホで、アプリ名とメニューの字が重ならないように2段にする */
+@media (max-width:520px){.site-header .wrap{flex-wrap:wrap;height:auto;min-height:0;padding-top:10px;padding-bottom:10px;row-gap:8px}.site-header .brand{flex:0 0 100%}.site-header .nav{flex:0 0 100%;margin-left:0;display:flex;justify-content:space-between;font-size:14px}}
+</style>
 </head>
 <body class="ny">
 <header class="site-header">
@@ -33,54 +37,93 @@
     </nav>
   </div>
 </header>
-<main class="wrap doc">
+<main class="wrap doc" style="word-break:auto-phrase;line-break:strict;text-wrap:pretty">
 <p class="label">Privacy Policy</p>
-<h1>にゃんグル プライバシーポリシー</h1>
-<p class="updated">制定日：2026年11月1日（広告について改定）　／　提供者：Oh!nasu Works</p>
+<h1>にゃんグル <span style="white-space:nowrap">プライバシーポリシー</span></h1>
+<p class="updated">制定日：2026年11月1日（広告について改定）　／　最終改定日：2026年12月26日（広告の同意と Android版について追加）　／　提供者：Oh!nasu Works</p>
 
-<p>Oh!nasu Works（以下「当スタジオ」）は、iOS / iPadOS アプリ「にゃんグル」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。</p>
+<p>Oh!nasu Works（以下「当スタジオ」）は、iPhone・iPad・Android のアプリ「にゃんグル」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。iPhone・iPad版と Android版で違うところは、分けて書いています。</p>
 
 <h2>1. 集める情報について</h2>
-<p>本アプリには会員登録やログインはありません。当スタジオが利用者の氏名・メールアドレスなどの個人情報を集めたり、当スタジオのサーバーに送ったりすることはありません。ただし、無料版では広告を表示するため、下記「7. 広告・トラッキング」のとおり、広告配信事業者（Google）が端末の情報を受け取ります。</p>
+<p>本アプリには会員登録やログインはありません。当スタジオが利用者の氏名・メールアドレスなどの個人情報を集めたり、当スタジオのサーバーに送ったりすることはありません。ただし、無料版では広告を表示するため、下記「7.&nbsp;広告・トラッキング」のとおり、広告配信事業者（Google など）が端末の情報を受け取ります。また、Android版では、手書きの文字を読み取る Google の部品が、下記「4.&nbsp;マイク・音声認識・手書き」のとおり、端末の情報を Google に送ることがあります。声で答える機能を使うと、音声が Apple や Google などの音声認識サービスで処理されることがあります（同じ「4.」で説明しています）。</p>
 
-<h2>2. 端末の中だけに保存されるデータ</h2>
+<h2>2. 端末の中に保存されるデータ</h2>
 <ul>
 <li>学習の記録（XP・ステージのメダル・単語の習熟度・連続記録・好感度など）</li>
 <li>トレカ・コイン・着せ替えなどのゲームの進み具合</li>
 <li>設定した名前・誕生日・表示の設定</li>
 <li>「推し写真の設定」で選んだ写真（アイコン・壁紙・ホームの絵・クリア画面）</li>
 </ul>
-<p>これらは利用者の端末の中に保存されます。iCloud にサインインしている場合は、同じ Apple アカウントの iPhone・iPad で続きから遊べるよう、写真以外の学習・ゲームの記録を<b>利用者ご自身の iCloud</b>（Apple のサービス）にも保存します。当スタジオがこれらのデータを受け取ったり見たりすることはありません。iCloud への保存は、iPhone の「設定 › あなたの名前 › iCloud」でこのアプリをオフにすると止められます。</p>
+<p>これらは利用者の端末の中に保存されます。当スタジオがこれらのデータを受け取ったり見たりすることはありません。次の場合は、利用者ご自身の iCloud や Google アカウントなどにも保存されます。</p>
+<ul>
+<li><b>iCloud での引き継ぎ（iPhone・iPad版）</b>：iCloud にサインインしている場合は、同じ Apple アカウントの iPhone・iPad で続きから遊べるよう、写真以外の学習・ゲームの記録を<b>利用者ご自身の iCloud</b>（Apple のサービス）にも保存します。iCloud への保存は、iPhone の「設定 › あなたの名前 › iCloud」でこのアプリをオフにすると止められます。</li>
+<li><b>端末のバックアップ</b>：iCloud バックアップや、Android の Google アカウントへのバックアップをオンにしている場合は、上のデータが、写真も含めてバックアップに入ることがあります。これは Apple や Google の仕組みで行われ、端末の設定で止められます。</li>
+</ul>
 
 <h2>3. 写真へのアクセス</h2>
-<p>「推し写真の設定」では、利用者が選んだ写真だけを読み込みます。写真ライブラリ全体を読み取ったり、写真を外部（iCloud を含む）に送ったりすることはありません。写真はその端末の中だけに保存されます。</p>
+<p>「推し写真の設定」と「推しトレカメーカー」では、利用者が選んだ写真だけを読み込みます。写真ライブラリ全体を読み取ったり、写真を当スタジオや広告会社などに送ったりすることはありません（作ったカードを、利用者がご自身で共有する場合を除きます）。「推し写真の設定」の写真は端末の中に保存され、iCloud での引き継ぎには含まれません。ただし、端末のバックアップをオンにしている場合は、「2.&nbsp;端末の中に保存されるデータ」のとおり、バックアップに入ることがあります。</p>
 
-<h2>4. マイクと音声認識</h2>
-<p>会話モード・推しとトーク・ヨントン発音診断では、話した韓国語を採点するためにマイクと Apple の音声認識機能を使います。録音した音声を当スタジオが受け取ることはありません。音声認識は Apple が提供する機能で、端末の状況により Apple のサーバーで処理される場合があります。その取り扱いは <a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener">Apple のプライバシーポリシー</a>に従います。マイクと音声認識は、iPhone の「設定」からいつでもオフにできます。</p>
+<h2>4. マイク・音声認識・手書き</h2>
+<p>会話モード・推しとトーク・ヨントン発音診断などでは、話した韓国語を採点するためにマイクと音声認識の機能を使います。マイクを使うのは、利用者が声で答える時だけです。音声を当スタジオが受け取ることはありません。マイクの許可（iPhone・iPad版では音声認識の許可も）は、端末の「設定」からいつでもオフにできます。</p>
+<ul>
+<li><b>iPhone・iPad版</b>：Apple の音声認識機能を使います。端末の状況により Apple のサーバーで処理される場合があります。「ヨントン発音診断」では、自分の声を聞き返せるように、最後に話した声だけを端末の中に一時的に保存します。次に話すと新しい声に置きかわり、外部には送りません。Apple での取り扱いは <a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener">Apple のプライバシーポリシー</a>に従います。</li>
+<li><b>Android版</b>：端末に入っている音声認識サービス（多くの端末では Google のもの）を使います。本アプリは、音声を録音として保存しません。音声は、そのサービスを提供する会社のサーバーで処理される場合があります。その取り扱いは、<a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google のプライバシーポリシー</a>など、提供する会社の決まりに従います。</li>
+</ul>
+<p>手書きの問題では、書いた文字を端末の中で読み取ります。書いた文字が、当スタジオや Apple・Google に送られることはありません。</p>
+<p>Android版では、手書きの読み取りに Google の「ML Kit」という部品を使います。はじめて使う時に、読み取り用のデータを Google からダウンロードします。また、動作の調査と改善のために、端末の機種、アプリの名前とバージョン、処理の速さ、エラー、インストールごとに付く番号などの情報が Google に送られることがあります。くわしくは <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML Kit の規約（英語）</a>をご覧ください。</p>
 
-<h2>5. Game Center</h2>
+<h2>5. Game Center（iPhone・iPad版）</h2>
 <p>ランキング機能では Apple の Game Center を使い、サインインしている場合にゲームのスコアを Game Center に送ります。Game Center の情報は Apple が管理し、当スタジオが利用者の Apple アカウントの情報を受け取ることはありません。サインインしなくても本アプリは遊べます。</p>
 
 <h2>6. お支払い</h2>
-<p>プレミアム（買い切り）の購入は Apple の App Store を通じて行われます。お支払いの情報を当スタジオが受け取ることはありません。</p>
+<p>プレミアム（買い切り）の購入は、iPhone・iPad版では Apple の App Store、Android版では Google Play を通じて行われます。カード番号などのお支払いの情報を当スタジオが受け取ることはありません。</p>
 
 <h2>7. 広告・トラッキング</h2>
-<p>無料版では、Google LLC が提供する広告配信サービス「Google AdMob」を使って広告を表示します（プレミアムを購入すると広告は表示されません）。広告の表示・効果の測定・不正防止のため、AdMob は次のような情報を自動的に取得することがあります。</p>
+<p>無料版では、Google LLC が提供する広告配信サービス「Google AdMob」を使って広告を表示します（プレミアムを購入すると広告は表示されません）。広告の表示・効果の測定・利用状況の分析・不正防止のため、AdMob は次のような情報を自動的に取得することがあります。</p>
 <ul>
-<li>広告識別子（IDFA。利用者が許可した場合のみ）・端末やOSの種類・言語などの端末の情報</li>
-<li>IPアドレスから推定されるおおよその地域</li>
+<li>広告識別子（iPhone・iPad版は IDFA で、利用者が許可した場合のみ。Android版は広告ID）・端末やOSの種類・言語などの端末の情報</li>
+<li>IPアドレスと、そこから推定されるおおよその地域</li>
 <li>広告の表示やタップの記録、アプリの動作・クラッシュに関する情報</li>
 </ul>
+
+<h3 style="margin-top:26px;font-size:18px">広告の同意（ヨーロッパなど）</h3>
+<p>EEA（EU諸国・ノルウェー・アイスランドなど）・イギリス・スイスで無料版をお使いの場合は、広告を表示する前に、情報の利用に同意するかどうかを画面でおたずねします。お答えいただくまで、広告は読み込みません。</p>
+<ul>
+<li><b>「同意」</b>：Google と、画面の「パートナーのリスト」にある会社が、上の情報を、利用者に合わせた広告の表示や効果の測定などに使うことがあります。</li>
+<li><b>「同意しない」</b>：すべての機能をそのまま使えます。広告は表示されますが、利用者に合わせた内容にはなりません。iPhone・iPad版では、下のトラッキングの許可もおたずねしません。</li>
+<li><b>「オプションを管理」</b>：使う目的や会社ごとに選べます。「正当な利益」として行われる利用を断ることもできます。</li>
+</ul>
+
+<h3 style="margin-top:26px;font-size:18px">同意をあとから変える方法</h3>
+<p>同意した内容は、いつでも変えたり、取り消したりできます。本アプリの「設定」を開き、<b>「広告のプライバシー設定」</b>をタップすると、選び直す画面が開きます。この項目は、上の地域で無料版をお使いの場合に表示されます。</p>
+<p>上の地域の方は、ご自身の情報の確認・訂正・削除などを求めたり、お住まいの国の個人情報の監督機関に相談したりすることもできます。ご希望の方は、下の「お問い合わせ」までご連絡ください。広告の情報は Google などの各社が持っているため、各社の窓口をご案内することがあります。</p>
+
+<h3 style="margin-top:26px;font-size:18px">トラッキングの許可（iPhone・iPad版）</h3>
 <p>本アプリは初回の起動時などに、アプリをまたいだ追跡（トラッキング）の許可を Apple の画面でおたずねします。許可しない場合でも、すべての機能を使えます（その場合は、利用者に合わせない一般的な広告が表示されます）。許可はあとから iPhone の「設定 › プライバシーとセキュリティ › トラッキング」で変更できます。</p>
-<p>AdMob による情報の取り扱いは、<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のパートナーのサイトやアプリでのデータ使用</a>および <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google のプライバシーポリシー</a>に従います。</p>
+
+<h3 style="margin-top:26px;font-size:18px">広告ID（Android版）</h3>
+<p>Android の広告ID は、端末の設定でリセットしたり、削除したりできます。削除すると、本アプリや広告サービスは広告ID を読み取れなくなります。</p>
+
+<h3 style="margin-top:26px;font-size:18px">Google による情報の取り扱い</h3>
+<p>AdMob による情報の取り扱いは、<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のパートナーのサイトやアプリでのデータ使用</a>および <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google のプライバシーポリシー</a>に従います。Google の広告サービスでの個人情報の扱いは、<a href="https://business.safety.google/privacy/" target="_blank" rel="noopener">Google の説明ページ（英語）</a>でも確認できます。</p>
 
 <h2>8. お子さまの利用</h2>
-<p>当スタジオは利用者の個人情報を集めません。無料版の広告は、広告の内容の上限を「すべてのユーザー向け」に設定しています。プレミアムの購入には、保護者の方の Apple のファミリー共有・承認と購入リクエストの設定をおすすめします。</p>
+<p>Android版は、13歳以上の方を対象としています。当スタジオは、お子さまを含む利用者の個人情報を集めません。無料版の広告は、広告の内容の上限を「すべてのユーザー向け」に設定しています。プレミアムの購入には、保護者の方による購入の承認の設定（Apple のファミリー共有の「承認と購入のリクエスト」、Google Play のファミリー グループの購入の承認）をおすすめします。</p>
 
-<h2>9. 改定</h2>
+<h2>9. データの保管と削除</h2>
+<p>本アプリを通じて当スタジオが利用者の個人情報を受け取ることはないため、当スタジオが保管しているものはありません。</p>
+<ul>
+<li>端末の中のデータは、本アプリを削除すると消えます。「推し写真の設定」の写真は、アプリの中でも消せます。</li>
+<li>iCloud での引き継ぎで保存した記録は、利用者ご自身の iCloud に残り、本アプリをもう一度入れた時に引き継がれます。</li>
+<li>端末のバックアップに入ったデータは、iCloud や Google アカウントのバックアップの設定から削除できます。</li>
+<li>広告や手書きの読み取りのために Google などの各社が受け取った情報は、各社の決まりに従って保管・削除されます。</li>
+</ul>
+<p>端末の中のデータは、iOS や Android の仕組みで守られます。Android版の広告と手書きの部品が Google に送る情報は、暗号化して送られます。</p>
+
+<h2>10. 改定</h2>
 <p>このポリシーは、必要に応じて改定することがあります。改定した場合は、このページでお知らせします。</p>
 
-<h2>10. お問い合わせ</h2>
+<h2>11. お問い合わせ</h2>
 <p>Oh!nasu Works　<a href="mailto:ohnasu.works@gmail.com">ohnasu.works@gmail.com</a></p>
 </main>
 <footer class="site-footer">
@@ -91,7 +134,7 @@
       <a href="index.html">にゃんグル</a>
       <a href="privacy.html">プライバシーポリシー</a>
       <a href="support.html">サポート</a>
-      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">利用規約</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">利用規約（iPhone・iPad版）</a>
     </nav>
   </div>
 </footer>
