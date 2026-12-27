@@ -33,25 +33,29 @@ body.pf { --bg:#FFFFFF; --surface:#FFFFFF; --soft:#FBF1F0; --ink:#231F1E; --mute
 <main class="wrap doc">
 <p class="label">Privacy policy</p>
 <h1>PDFriend プライバシーポリシー</h1>
-<p class="updated">最終更新日：2026年12月2日</p>
+<p class="updated">最終更新日：2026年12月27日</p>
 <p class="lang-switch"><a href="#en">English</a></p>
+
+<p>このポリシーは、PDFriend の iPhone・iPad・Mac 版（以下「Apple 版」）と Android 版の両方に適用されます。版によって違うところは、その都度書いています。</p>
 
 <h2>1. 基本方針</h2>
 <p>PDFriend（以下「本アプリ」）は、利用者のPDF・画像・文書の内容を、開発者や外部のサーバーに送信しません。PDFの編集、文字の読み取り（OCR）、AIによる要約・翻訳は、すべて端末の中で行います。開発者が利用者の個人情報を収集・保存することはありません。</p>
 
 <h2>2. 本アプリが扱うデータと保存場所</h2>
 <ul>
-<li><b>PDF・画像・読み込んだファイル</b>：端末の中の本アプリの保存場所に置きます（「ファイル」アプリの「このiPhone内 › PDFriend」からも見られます）。iCloud Drive などから読み込んだ場合は、その写しを端末の中に保存します</li>
-<li><b>署名・スタンプ・設定</b>：端末の中にだけ保存します</li>
-<li><b>追加したフォント</b>：ダウンロードしたフォントや読み込んだフォントは、端末の中にだけ保存します</li>
-<li><b>AIの要約・翻訳</b>：Apple の端末内の機能（Apple Intelligence・翻訳）を使います。PDFの内容が外部に送られることはありません。翻訳の言語データは、必要な時に Apple から端末にダウンロードされます</li>
+<li><b>PDF・画像・読み込んだファイル</b>：端末の中の本アプリの保存場所に置きます（iPhone・iPad では「ファイル」アプリの「このiPhone内 › PDFriend」などからも見られます）。iCloud Drive や Google ドライブなどから読み込んだ場合は、その写しを端末の中に保存します</li>
+<li><b>署名・スタンプ・設定</b>：端末の中に保存します。開発者には送りません</li>
+<li><b>追加したフォント</b>：ダウンロードしたフォントや読み込んだフォントは、端末の中に保存します</li>
+<li><b>AIの要約・翻訳（Apple 版）</b>：Apple の端末内の機能（Apple Intelligence・翻訳）を使います。PDFの内容が外部に送られることはありません。翻訳の言語データは、必要な時に Apple から端末にダウンロードされます</li>
+<li><b>AIの要約・翻訳（Android 版）</b>：要約は、本アプリが端末の中で大事な文を選んで作ります。翻訳は、Google の「ML Kit」を使って端末の中で行います。PDFの内容が外部に送られることはありません。翻訳の言語データは、必要な時に Google から端末にダウンロードされます</li>
+<li><b>端末のバックアップ</b>：端末の設定でバックアップをオンにしている場合、本アプリのデータ（PDF・署名・スタンプ・設定など）が、端末の機能によって、利用者自身の iCloud（Apple 版）または Google アカウント（Android 版）に保存されることがあります。開発者がその内容を見ることはできません</li>
 </ul>
 
 <h2>3. 権限の利用目的</h2>
 <ul>
 <li><b>カメラ</b>：書類をスキャンしてPDFにするため。撮影は利用者が操作した時だけ行います</li>
 <li><b>写真の選択</b>：画像からPDFを作る時や、PDFに画像を入れる時に、選んだ写真だけを受け取ります（写真ライブラリ全体にはアクセスしません）</li>
-<li><b>アプリのトラッキング</b>：広告を利用者に合ったものにするために、許可を求める場合があります。許可しなくても、本アプリのすべての機能を使えます</li>
+<li><b>アプリのトラッキング（Apple 版）</b>：広告を利用者に合ったものにするために、許可を求める場合があります。許可しなくても、本アプリのすべての機能を使えます</li>
 </ul>
 
 <h2>4. インターネットへの接続</h2>
@@ -59,14 +63,17 @@ body.pf { --bg:#FFFFFF; --surface:#FFFFFF; --soft:#FBF1F0; --ink:#231F1E; --mute
 <ul>
 <li>利用者が選んだフォントのダウンロード（GitHub 上で公開されている Google Fonts のファイル）</li>
 <li>利用者が入力したWebページの読み込み（WebページからPDFを作る機能）</li>
-<li>広告の表示、購入の確認</li>
+<li>広告の表示、広告についての同意の確認、購入の確認</li>
+<li>Android 版：書類のスキャンの部品と、翻訳の言語データのダウンロード、下記「6. その他の第三者サービス」の ML Kit の利用状況の送信</li>
 </ul>
 
 <h2>5. 広告について</h2>
-<p>本アプリは、無料でお使いいただくために、Google が提供する広告サービス「Google AdMob」を利用しています。広告はライブラリ画面の下にだけ表示します。広告を表示するため、Google が端末の識別子（広告IDなど）、おおまかな位置（IPアドレスから推定）、広告の表示やタップの状況などの情報を取得する場合があります。これらの情報は Google のプライバシーポリシーに従って扱われ、開発者がこれらの情報から利用者個人を特定することはありません。</p>
+<p>本アプリは、無料でお使いいただくために、Google が提供する広告サービス「Google AdMob」を利用しています。広告はライブラリ画面の下にだけ表示します。広告を表示するため、Google が端末の識別子（広告IDなど）、おおまかな位置（IPアドレスから推定）、広告の表示やタップなどの操作の状況、動作の速さや不具合などの診断情報を取得する場合があります。これらの情報は Google のプライバシーポリシーに従って扱われ、開発者がこれらの情報から利用者個人を特定することはありません。</p>
 <ul>
 <li>本アプリは、PDF・画像・文書の内容を広告サービスに渡しません</li>
-<li>広告ID（IDFA）は、利用者が「アプリのトラッキング」を許可した場合にだけ使われます。許可は iPhone の「設定 › プライバシーとセキュリティ › トラッキング」からいつでも変更できます</li>
+<li>Apple 版では、広告ID（IDFA）は、利用者が「アプリのトラッキング」を許可した場合にだけ使われます。許可は iPhone の「設定 › プライバシーとセキュリティ › トラッキング」からいつでも変更できます</li>
+<li>Android 版では、広告 ID が、利用者の関心に合わせた広告の表示に使われる場合があります。広告 ID は、端末の設定の「広告」の画面から、リセットや削除ができます（場所や名前は機種によって異なります）</li>
+<li>Android 版では、欧州経済領域・英国・スイスなど同意が必要な地域で、広告の表示前に同意の画面を表示します。同意は「設定 › 広告のプライバシー設定」から変更できます</li>
 <li>「PDFriend Pro」を購入すると、広告は表示されなくなります</li>
 </ul>
 <ul>
@@ -76,12 +83,14 @@ body.pf { --bg:#FFFFFF; --surface:#FFFFFF; --soft:#FBF1F0; --ink:#231F1E; --mute
 
 <h2>6. その他の第三者サービス</h2>
 <ul>
-<li><b>App Store / StoreKit</b>：「PDFriend Pro」の購入と復元（決済情報は Apple が管理し、開発者は受け取りません）</li>
-<li>解析（アクセス解析）のサービスは使用していません</li>
+<li><b>App Store / StoreKit（Apple 版）</b>：「PDFriend Pro」の購入と復元（決済情報は Apple が管理し、開発者は受け取りません）</li>
+<li><b>Google Play の課金サービス（Android 版）</b>：「PDFriend Pro」の購入と復元。カード番号などの決済情報は Google が管理し、開発者は受け取りません。開発者は、返金などの対応のため、注文番号、購入日時、金額、国や地域などを Google Play の管理画面で確認できます</li>
+<li><b>Google ML Kit（Android 版）</b>：文字の読み取り・翻訳・書類のスキャンに使います。処理は端末の中で行い、PDF・画像・文字の内容は Google に送られません。一方で、Google が、不具合の診断と利用状況の分析のために、端末の機種やOSの版、本アプリの名前と版、端末やインストールごとの識別子、処理にかかった時間、エラーの種類、選んだ翻訳の言語などの情報を取得します。くわしくは <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">Google の説明</a>をご覧ください</li>
+<li>開発者は、このほかに解析（アクセス解析）のサービスを組み込んでいません</li>
 </ul>
 
 <h2>7. データの削除</h2>
-<p>本アプリの中のPDFは、ライブラリからいつでも削除できます。本アプリを削除すると、端末の中の本アプリのデータ（PDF・署名・スタンプ・フォント・設定）がすべて削除されます。読み込む前の元のファイル（iCloud Drive などにあるもの）は削除されないため、「ファイル」アプリから削除してください。</p>
+<p>本アプリの中のPDFは、ライブラリからいつでも削除できます。本アプリを削除すると、端末の中の本アプリのデータ（PDF・署名・スタンプ・フォント・設定）がすべて削除されます。読み込む前の元のファイル（iCloud Drive や Google ドライブなどにあるもの）は削除されないため、保存した場所から削除してください。端末のバックアップに保存された分は、iCloud または Google アカウントのバックアップの管理画面から削除できます。</p>
 
 <h2>8. お子様のプライバシー</h2>
 <p>本アプリは13歳未満のお子様を主な対象としていません。開発者はお子様の個人情報を収集しません。</p>
@@ -95,24 +104,28 @@ body.pf { --bg:#FFFFFF; --surface:#FFFFFF; --soft:#FBF1F0; --ink:#231F1E; --mute
 <hr style="margin:48px 0;border:none;border-top:1px solid var(--line)">
 
 <h1 id="en">PDFriend Privacy Policy</h1>
-<p class="updated">Last updated: December 2, 2026</p>
+<p class="updated">Last updated: December 27, 2026</p>
+
+<p>This policy applies to both the iPhone, iPad, and Mac version (the "Apple version") and the Android version of PDFriend. Differences between versions are noted where they apply.</p>
 
 <h2>1. Our approach</h2>
 <p>PDFriend ("the App") never sends the content of your PDFs, images, or documents to the developer or to any outside server. Editing, text recognition (OCR), and AI summaries and translations all happen on your device. The developer does not collect or store your personal information.</p>
 
 <h2>2. Data the App handles and where it is stored</h2>
 <ul>
-<li><b>PDFs, images, and imported files</b>: stored in the App's storage on your device (also visible in the Files app under On My iPhone › PDFriend). When you import a file from iCloud Drive or another location, a copy is stored on your device</li>
-<li><b>Signatures, stamps, and settings</b>: stored only on your device</li>
-<li><b>Added fonts</b>: downloaded or imported fonts are stored only on your device</li>
-<li><b>AI summaries and translations</b>: use Apple's on-device features (Apple Intelligence and Translation). Your PDF content is never sent anywhere. Language data for translation may be downloaded from Apple when needed</li>
+<li><b>PDFs, images, and imported files</b>: stored in the App's storage on your device (on iPhone and iPad, also visible in the Files app, for example under On My iPhone › PDFriend). When you import a file from iCloud Drive, Google Drive, or another location, a copy is stored on your device</li>
+<li><b>Signatures, stamps, and settings</b>: stored on your device. They are never sent to the developer</li>
+<li><b>Added fonts</b>: downloaded or imported fonts are stored on your device</li>
+<li><b>AI summaries and translations (Apple version)</b>: use Apple's on-device features (Apple Intelligence and Translation). Your PDF content is never sent anywhere. Language data for translation may be downloaded from Apple when needed</li>
+<li><b>AI summaries and translations (Android version)</b>: summaries are made on your device by the App, which picks out the key sentences. Translations are made on your device with Google's ML Kit. Your PDF content is never sent anywhere. Language data for translation may be downloaded from Google when needed</li>
+<li><b>Device backup</b>: if backup is turned on in your device settings, the App's data (such as PDFs, signatures, stamps, and settings) may be saved by your device to your own iCloud (Apple version) or Google Account (Android version). The developer cannot see it</li>
 </ul>
 
 <h2>3. Permissions</h2>
 <ul>
 <li><b>Camera</b>: to scan documents into PDFs, only when you choose to scan</li>
 <li><b>Photo selection</b>: to make PDFs from images or add images to PDFs. Only the photos you pick are shared with the App</li>
-<li><b>App tracking</b>: the App may ask for permission so that ads can be more relevant to you. All features work even if you don't allow it</li>
+<li><b>App tracking (Apple version)</b>: the App may ask for permission so that ads can be more relevant to you. All features work even if you don't allow it</li>
 </ul>
 
 <h2>4. Internet connection</h2>
@@ -120,14 +133,17 @@ body.pf { --bg:#FFFFFF; --surface:#FFFFFF; --soft:#FBF1F0; --ink:#231F1E; --mute
 <ul>
 <li>Downloading fonts you choose (Google Fonts files published on GitHub)</li>
 <li>Loading a web page whose address you entered (PDF from web page)</li>
-<li>Showing ads and verifying purchases</li>
+<li>Showing ads, checking your ad consent, and verifying purchases</li>
+<li>Android version: downloading the document scanner component and translation language data, and sending the ML Kit usage information described in "6. Other third-party services"</li>
 </ul>
 
 <h2>5. Advertising</h2>
-<p>To keep the App free to use, it uses Google AdMob, an advertising service provided by Google. Ads appear only at the bottom of the Library screen. To show ads, Google may collect information such as device identifiers (e.g. the advertising ID), approximate location (estimated from your IP address), and ad views and taps. This information is handled under Google's Privacy Policy, and the developer does not use it to identify you.</p>
+<p>To keep the App free to use, it uses Google AdMob, an advertising service provided by Google. Ads appear only at the bottom of the Library screen. To show ads, Google may collect information such as device identifiers (e.g. the advertising ID), approximate location (estimated from your IP address), ad views, taps, and other interactions, and diagnostic information such as performance and crashes. This information is handled under Google's Privacy Policy, and the developer does not use it to identify you.</p>
 <ul>
 <li>The App never shares the content of your PDFs, images, or documents with the advertising service</li>
-<li>The advertising identifier (IDFA) is used only if you allow app tracking. You can change this at any time in Settings › Privacy &amp; Security › Tracking</li>
+<li>In the Apple version, the advertising identifier (IDFA) is used only if you allow app tracking. You can change this at any time in Settings › Privacy &amp; Security › Tracking</li>
+<li>In the Android version, the advertising ID may be used to show ads based on your interests. You can reset or delete it on the Ads screen in your device settings (the location and name vary by device)</li>
+<li>In the Android version, where consent is required (such as the European Economic Area, the UK, and Switzerland), a consent screen appears before any ads are shown. You can change your choice in Settings › Ad Privacy Settings</li>
 <li>Purchasing PDFriend Pro removes all ads</li>
 </ul>
 <ul>
@@ -137,12 +153,14 @@ body.pf { --bg:#FFFFFF; --surface:#FFFFFF; --soft:#FBF1F0; --ink:#231F1E; --mute
 
 <h2>6. Other third-party services</h2>
 <ul>
-<li><b>App Store / StoreKit</b>: purchasing and restoring PDFriend Pro (payment information is handled by Apple; the developer does not receive it)</li>
-<li>No analytics services are used</li>
+<li><b>App Store / StoreKit (Apple version)</b>: purchasing and restoring PDFriend Pro (payment information is handled by Apple; the developer does not receive it)</li>
+<li><b>Google Play Billing (Android version)</b>: purchasing and restoring PDFriend Pro. Payment details such as card numbers are handled by Google, and the developer does not receive them. To handle requests such as refunds, the developer can see the order number, purchase date, amount, and country or region in the Google Play console</li>
+<li><b>Google ML Kit (Android version)</b>: used for text recognition, translation, and document scanning. Processing happens on your device, and the content of your PDFs, images, and text is not sent to Google. However, Google collects information such as device model and OS version, the App's name and version, device or per-installation identifiers, processing time, error types, and the translation languages you choose, for diagnostics and usage analytics. See <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">Google's explanation</a> for details</li>
+<li>The developer has not added any other analytics services</li>
 </ul>
 
 <h2>7. Deleting your data</h2>
-<p>You can delete PDFs from the Library at any time. Deleting the App removes all of its data on your device (PDFs, signatures, stamps, fonts, and settings). The original files you imported from (for example in iCloud Drive) are not deleted; you can delete them in the Files app.</p>
+<p>You can delete PDFs from the Library at any time. Deleting the App removes all of its data on your device (PDFs, signatures, stamps, fonts, and settings). The original files you imported from (for example in iCloud Drive or Google Drive) are not deleted; you can delete them where they are stored. Copies saved in your device backup can be deleted from the backup settings of your iCloud or Google Account.</p>
 
 <h2>8. Children's privacy</h2>
 <p>The App is not directed at children under 13. The developer does not collect personal information from children.</p>
