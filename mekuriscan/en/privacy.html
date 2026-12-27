@@ -33,19 +33,20 @@
 <main class="wrap doc">
 <p class="label">Privacy policy</p>
 <h1>Mekuri Scan Privacy Policy</h1>
-<p class="updated">Last updated: November 28, 2026</p>
+<p class="updated">Last updated: December 28, 2026 (added the Android version)</p>
+<p>This policy applies to both the iPhone, iPad and Mac version ("the Apple version") and the Android version of Mekuri Scan. Differences between versions are noted where they apply.</p>
 <h2>1. Our approach</h2>
-<p>Mekuri Scan ("the app") does not send your scanned images or the card and book information you enter to the developer or any outside server. The developer does not collect or store your personal information.</p>
+<p>Mekuri Scan ("the app") does not send your scanned images or the card and book information you enter to the developer. Images are never sent to any outside server. The only information sent outside is described in sections 3, 5 and 7. The developer does not collect or store your personal information.</p>
 <h2>2. Data the app handles and where it is stored</h2>
 <ul>
 <li><b>Scanned and imported images</b> (card fronts and backs, book pages): stored only on your device</li>
 <li><b>Card and book information</b> (names, folders, tags, condition, notes, date acquired, purchase price, titles, authors, bookmarks, etc.): stored only on your device</li>
-<li><b>Page text</b>: read with on-device text recognition (Apple Vision) so you can search inside books, and stored only on your device</li>
-<li><b>Face matching</b>: to suggest card names, facial features are compared on your device only and never sent anywhere</li>
+<li><b>Page text</b>: read with on-device text recognition (Apple Vision on the Apple version, Google ML Kit on Android) so you can search inside books, and stored only on your device</li>
+<li><b>Face matching (Apple version only)</b>: to suggest card names, facial features are compared on your device only and never sent anywhere</li>
 <li><b>Settings</b>: stored only on your device</li>
 </ul>
 <h2>3. Information sent outside (only when looking up a book's title and author)</h2>
-<p>Only when filling in a book's title and author from its cover or barcode, the barcode number (ISBN) or the title text read from the cover is sent to the following services to search. Images are never sent. You can turn this off in Settings › Book Scanning.</p>
+<p>Only when filling in a book's title and author from its cover or barcode, the barcode number (ISBN), or the title, author and volume text read from the cover or file name, is sent to the following services to search. Images are never sent. You can turn this off in Settings › Book Scanning.</p>
 <ul>
 <li>National Diet Library Search (<a href="https://ndlsearch.ndl.go.jp/" target="_blank" rel="noopener">https://ndlsearch.ndl.go.jp/</a>)</li>
 <li>Google Books API (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>)</li>
@@ -53,15 +54,17 @@
 <h2>4. Permissions</h2>
 <ul>
 <li><b>Camera</b>: to scan and save cards and books. The video never leaves your device</li>
-<li><b>Add to Photos</b>: to save an image to Photos when you choose "Save Image" in the share menu</li>
+<li><b>Add to Photos (Apple version)</b>: to save an image to Photos when you choose "Save Image" in the share menu</li>
 <li><b>Photo and file pickers</b>: to import books and cards from photos or files. The app only receives the items you choose</li>
-<li><b>App Tracking</b>: to show more relevant ads in the free version. All features work even if you do not allow it</li>
+<li><b>App Tracking (Apple version)</b>: to show more relevant ads in the free version. All features work even if you do not allow it</li>
+<li><b>Internet access (Android version)</b>: to show ads, purchase and restore Pro, look up book titles and authors, and send the ML Kit information described in section 7</li>
 </ul>
 <h2>5. Advertising</h2>
 <p>The free version uses Google AdMob, an advertising service provided by Google. To show ads, Google may collect device identifiers (such as the advertising identifier), approximate location (estimated from the IP address), ad impressions and taps, and information about how the app runs. This information is handled under Google's Privacy Policy, and the developer cannot identify you from it.</p>
 <ul>
 <li>The app never passes your scanned images or card and book information to the ad service</li>
-<li>The advertising identifier is used only if you allow App Tracking. You can change this anytime in Settings › Privacy &amp; Security › Tracking</li>
+<li>Apple version: the advertising identifier is used only if you allow App Tracking. You can change this anytime in Settings › Privacy &amp; Security › Tracking</li>
+<li>Android version: the advertising ID is used. You can reset or delete it under "Ads" in your Android settings (the location varies by device)</li>
 <li>In regions that require consent, such as the European Economic Area, the UK and Switzerland, a consent form is shown before ads. You can change your choice in the app's Settings › Ad consent settings</li>
 <li>Purchasing Mekuri Scan Pro removes all ads</li>
 </ul>
@@ -70,14 +73,16 @@
 <li>How Google uses information from partner apps: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
 </ul>
 <h2>6. Backup</h2>
-<p>If you use the Pro automatic backup, data is saved only to the location you choose (iCloud Drive, Google Drive, OneDrive, Dropbox or other locations available in the Files app). The storage provider's privacy policy applies there. The developer never sees the contents of your backups.</p>
+<p>Backups are saved only to the location you choose: on the Apple version, iCloud Drive, Google Drive, OneDrive, Dropbox or other locations available in the Files app; on Android, a cloud service such as Google Drive, or a folder on your device or SD card. While the Pro automatic backup is on, data is saved to that same location automatically. The Android version's data is excluded from Android's automatic cloud backup. The storage provider's privacy policy applies there. The developer never sees the contents of your backups.</p>
 <h2>7. Other third-party services</h2>
 <ul>
-<li><b>App Store / StoreKit</b>: purchasing and restoring Mekuri Scan Pro (payment information is handled by Apple and never received by the developer)</li>
+<li><b>App Store / StoreKit (Apple version)</b>: purchasing and restoring Mekuri Scan Pro (payment information is handled by Apple and never received by the developer)</li>
+<li><b>Google Play Billing (Android version)</b>: purchasing and restoring Mekuri Scan Pro. Payment details such as card numbers are handled by Google and never received by the developer. To handle refunds and similar requests, the developer can see the order number, purchase date, amount, and country or region in the Google Play console</li>
+<li><b>Google ML Kit (Android version)</b>: to read page text and to scan books on the document scanner screen. Processing happens on your device, and images and recognized text are not sent to Google. However, for diagnostics and usage analytics, information such as the device model, Android version, app name and version, a per-installation identifier, processing speed and error types is sent to Google. See <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML Kit terms and privacy</a></li>
 <li>No analytics services are used</li>
 </ul>
 <h2>8. Deleting your data</h2>
-<p>Deleting a card or book in the app deletes its images and information from your device. Deleting the app deletes all its data on your device (backups you saved yourself and images saved to Photos remain).</p>
+<p>Deleting a card or book in the app deletes its images and information from your device. Deleting the app deletes all its data on your device (backups you saved yourself and images saved to Photos or elsewhere remain).</p>
 <h2>9. Children's privacy</h2>
 <p>The app is not primarily directed at children under 13. The developer does not collect children's personal information.</p>
 <h2>10. Changes to this policy</h2>
