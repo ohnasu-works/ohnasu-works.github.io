@@ -1,5 +1,5 @@
 /* Oh!nasu Works — トップページの動き
-   1 メニュー  2 話すキャラ  3 学習ゲームの切りかえと問題  4 ミニゲームの列  5 動くデモ  6 そのほか */
+   1 メニュー  2 最初の画面の紹介  3 学習ゲームの問題  4 ミニゲームの列  5 動くデモ  6 そのほか */
 (function () {
   var S = JSON.parse(document.getElementById('str').textContent);
   var root = document.documentElement;
@@ -24,43 +24,33 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); mb.focus(); } });
   window.matchMedia('(min-width: 961px)').addEventListener('change', function (m) { if (m.matches) setMenu(false); });
 
-  /* ---------- 2 話すキャラ ---------- */
-  var cast = $('.cast'), chs = $$('.ch', cast), castOn = watch(cast), talkT, last = -1, touched = 0;
-  function talk(ch) {
-    clearTimeout(talkT);
-    chs.forEach(function (c) { if (c !== ch) c.classList.remove('talk', 'hop'); });
-    var say = $('.say', ch), r = ch.getBoundingClientRect(), mid = r.left + r.width / 2, half = say.offsetWidth / 2 + 12;
-    var l = mid - half < 0, rr = mid + half > root.clientWidth;
-    say.classList.toggle('at-l', l); say.classList.toggle('at-r', rr);
-    say.style.left = l ? Math.max(0, 12 - r.left) + 'px' : ''; say.style.right = rr ? Math.max(0, r.right - root.clientWidth + 12) + 'px' : '';
-    ch.classList.remove('hop'); void ch.offsetWidth; ch.classList.add('hop', 'talk');
-    talkT = setTimeout(function () { ch.classList.remove('talk', 'hop'); }, 2300);
-  }
-  chs.forEach(function (c) { c.addEventListener('click', function () { touched = Date.now(); talk(c); }); });
-  setInterval(function () {
-    if (!castOn() || Date.now() - touched < 6000) return;
-    var l = chs.filter(function (c) { return c.offsetParent; }), n;
-    do { n = Math.floor(Math.random() * l.length); } while (n === last && l.length > 1);
-    last = n; talk(l[n]);
-  }, 3400);
-
-  /* ---------- 3 学習ゲーム ---------- */
-  var learn = $('#learn'), stage = $('.stage'), tabs = $$('.tabs [role=tab]'), pans = $$('.pan'), stageOn = watch(stage);
-  var cur = 0, prog = 0, hold = false, SPAN = 11000;
+  /* ---------- 2 最初の画面の紹介 ---------- */
+  var show_ = $('.show'), tabs = $$('.dots [role=tab]'), slides = $$('.slide'), stageOn = watch($('.slides'));
+  var cur = 0, prog = 0, hold = false, SPAN = 6000;
   function show(i, focus) {
     cur = (i + tabs.length) % tabs.length; prog = 0;
     tabs.forEach(function (t, k) { var on = k === cur; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; t.style.setProperty('--p', 0); });
-    pans.forEach(function (p, k) { p.classList.toggle('is-on', k === cur); p.inert = k !== cur; });
-    learn.style.setProperty('--c', tabs[cur].dataset.c);
-    quizzes[cur].start();
+    slides.forEach(function (p, k) { p.classList.toggle('is-on', k === cur); p.inert = k !== cur; if (k === cur || k === (cur + 1) % slides.length) $('img', p).loading = 'eager'; });
     if (focus) tabs[cur].focus();
   }
+  function choose(i, focus) { hold = true; show(i, focus); tabs[cur].style.setProperty('--p', 1); }
   tabs.forEach(function (t, i) {
-    t.addEventListener('click', function () { hold = true; show(i); t.style.setProperty('--p', 1); });
-    t.addEventListener('keydown', function (e) { var d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); hold = true; show(cur + d, true); } });
+    t.addEventListener('click', function () { choose(i); });
+    t.addEventListener('keydown', function (e) { var d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); choose(cur + d, true); } });
+  });
+  show(0);
+  show_.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') show_.dataset.over = 1; });
+  show_.addEventListener('pointerleave', function () { delete show_.dataset.over; });
+  /* スマホは横にすべらせても切りかわる */
+  var sx = null, sy = 0;
+  $('.slides').addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+  $('.slides').addEventListener('touchend', function (e) {
+    if (sx === null) return; var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.6) choose(cur + (dx < 0 ? 1 : -1));
   });
 
-  function Quiz(box, color) {
+  /* ---------- 3 学習ゲームの問題：画面に見えたら始まる ---------- */
+  function Quiz(box, color, on) {
     var data = JSON.parse(box.dataset.quiz), see = $('.q-see', box), opts = $('.q-opts', box), n = -1, mine = false, t = [], me = this;
     box.style.setProperty('--pc', color);
     function later(f, ms) { t.push(setTimeout(f, ms)); }
@@ -79,10 +69,10 @@
       opts.textContent = '';
       it[2].forEach(function (w) {
         var bt = document.createElement('button'); bt.type = 'button'; bt.textContent = w;
-        bt.addEventListener('click', function () { mine = true; hold = true; tabs[cur].style.setProperty('--p', 1); pick(bt, w === ans); });
+        bt.addEventListener('click', function () { mine = true; pick(bt, w === ans); });
         opts.append(bt);
       });
-      if (!mine) later(function () { if (!stopped && stageOn()) pick([].filter.call(opts.children, function (x) { return x.textContent === ans; })[0], true); else later(next, 1500); }, 2700);
+      if (!mine) later(function () { if (on()) pick([].filter.call(opts.children, function (x) { return x.textContent === ans; })[0], true); else later(next, 1500); }, 2700);
     }
     function pick(bt, ok) {
       if (!ok) { bt.classList.remove('ng'); void bt.offsetWidth; bt.classList.add('ng'); return; }
@@ -93,19 +83,11 @@
     me.start = function () { mine = false; next(); };
     me.stop = clear;
   }
-  var quizzes = pans.map(function (p, i) { return new Quiz($('.quiz', p), tabs[i].dataset.c); });
-  var baseShow = show;
-  show = function (i, f) { quizzes.forEach(function (q) { q.stop(); }); baseShow(i, f); };
-  show(0);
-  stage.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') stage.dataset.over = 1; });
-  stage.addEventListener('pointerleave', function () { delete stage.dataset.over; });
-
-  /* スマホは絵を横にすべらせても切りかわる */
-  var sx = null, sy = 0;
-  $('.pans').addEventListener('touchstart', function (e) { if (e.target.closest('.quiz')) return; sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
-  $('.pans').addEventListener('touchend', function (e) {
-    if (sx === null) return; var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
-    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.6) { hold = true; show(cur + (dx < 0 ? 1 : -1)); tabs[cur].style.setProperty('--p', 1); }
+  var quizzes = $$('.quiz').map(function (box) {
+    var card = box.closest('.app'), q = new Quiz(box, card.style.getPropertyValue('--c'), watch(box)), begun = false;
+    new IntersectionObserver(function (es) { if (es[0].isIntersecting && !begun) { begun = true; q.start(); } }, { threshold: .3 }).observe(box);
+    q.again = function () { if (begun) q.start(); };
+    return q;
   });
 
   /* ---------- 4 ミニゲームの列 ---------- */
@@ -175,7 +157,7 @@
   var prev = performance.now(), tick = 0;
   (function loop(now) {
     var dt = Math.min(60, now - prev); prev = now; tick++;
-    if (stageOn() && !hold && !stage.dataset.over && !stage.contains(document.activeElement)) { prog += dt / SPAN; if (prog >= 1) show(cur + 1); else tabs[cur].style.setProperty('--p', prog.toFixed(3)); }
+    if (stageOn() && !hold && !show_.dataset.over && !show_.contains(document.activeElement)) { prog += dt / SPAN; if (prog >= 1) show(cur + 1); else tabs[cur].style.setProperty('--p', prog.toFixed(3)); }
     if (railOn()) {
       if (now && Date.now() > rest) { if (Math.abs(pos - rx.scrollLeft) > 3) pos = rx.scrollLeft; pos += dt * .038; var h = half(); if (pos >= h) pos -= h; rx.scrollLeft = pos; }
       else pos = rx.scrollLeft;
@@ -187,7 +169,7 @@
 
   /* ---------- 6 そのほか ---------- */
   var still = $('.still');
-  function setStop(v) { stopped = v; root.classList.toggle('still-on', v); still.textContent = v ? S.go : S.stop; vids(); if (!v) { hold = false; quizzes[cur].start(); } }
+  function setStop(v) { stopped = v; root.classList.toggle('still-on', v); still.textContent = v ? S.go : S.stop; vids(); if (!v) { hold = false; quizzes.forEach(function (q) { q.stop(); q.again(); }); } }
   still.addEventListener('click', function () { setStop(!stopped); });
   var v = $('.about video'), vIn = false;
   function vids() { if (vIn && !stopped) { var p = v.play(); if (p) p.catch(function () {}); } else v.pause(); }

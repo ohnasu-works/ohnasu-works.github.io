@@ -65,77 +65,48 @@ h2 { font-weight: 800; font-size: clamp(36px, 5.6vw, 68px); line-height: 1.15; l
 .hero .bang { display: inline-block; color: var(--leaf); transform-origin: 50% 100%; }
 .egg { display: inline-block; width: .3em; height: .72em; margin: 0 .025em; vertical-align: baseline; }
 .hero .lead { margin-top: clamp(14px, 1.8vw, 24px); font-weight: 700; font-size: clamp(19px, 2vw, 27px); line-height: 1.6; padding-inline: var(--gut); text-wrap: balance; }
-.cast { position: relative; max-width: 1340px; margin: clamp(26px, 3.4vw, 48px) auto 0; aspect-ratio: 1340 / 400; }
-.ch { position: absolute; left: var(--x); bottom: calc(var(--y) - .4%); width: var(--w); z-index: var(--z); padding: 0; border: 0; background: none; transform-origin: 50% 100%; }
-.ch img { width: 100%; height: auto; transform-origin: 50% 100%; animation: breathe 3.4s ease-in-out calc(var(--i) * -.47s) infinite; -webkit-user-drag: none; user-select: none; }
-.ch.fl img { animation-name: float; animation-duration: 4.6s; }
-.ch:focus-visible { outline-offset: 0; border-radius: 24px; }
-.js .ch { animation: popup .7s var(--ease) calc(.25s + var(--i) * .045s) backwards; }
 .js .hero .bang { animation: drop .8s cubic-bezier(.3, 1.5, .5, 1) .1s backwards; }
-.ch.hop img { animation: hop .62s var(--ease); }
-.ch.talk { z-index: 20; }
-.say { position: absolute; left: 50%; bottom: calc(100% + 10px); transform: translateX(-50%) scale(.6); transform-origin: 50% 100%; opacity: 0; visibility: hidden; display: block; width: max-content; max-width: 240px; padding: 10px 18px 11px; border-radius: 20px; background: var(--ink); color: var(--bg); font-weight: 400; font-size: 15px; line-height: 1.4; transition: transform .28s cubic-bezier(.3, 1.6, .5, 1), opacity .15s, visibility 0s .2s; pointer-events: none; }
-.say b { display: block; font-weight: 800; font-size: 21px; line-height: 1.3; }
-.say::after { content: ""; position: absolute; left: 50%; top: calc(100% - 1px); margin-left: -9px; border: 9px solid transparent; border-top-color: var(--ink); border-bottom: 0; }
-.talk .say { transform: translateX(-50%); opacity: 1; visibility: visible; transition: transform .28s cubic-bezier(.3, 1.6, .5, 1), opacity .1s; }
-.say.at-l { left: 0; transform: scale(.6); transform-origin: 20% 100%; } .talk .say.at-l { transform: none; } .say.at-l::after { left: 30px; }
-.say.at-r { left: auto; right: 0; transform: scale(.6); transform-origin: 80% 100%; } .talk .say.at-r { transform: none; } .say.at-r::after { left: auto; right: 20px; }
-@keyframes breathe { 50% { transform: scale(1.02, .975); } }
-@keyframes float { 50% { transform: translateY(-9%) rotate(2deg); } }
-@keyframes hop { 0% { transform: scale(1.1, .86); } 40% { transform: translateY(-20%) scale(.96, 1.06); } 78% { transform: scale(1.06, .94); } }
-@keyframes popup { from { transform: translateY(70%) scale(.7); opacity: 0; } }
 @keyframes drop { 0% { transform: translateY(-1.1em); opacity: 0; } 62% { transform: scale(1.25, .74); opacity: 1; } 82% { transform: scale(.94, 1.07); } }
 @media (max-width: 720px) {
   .hero h1 { font-size: 24.5vw; }
   .hero .works { display: block; margin-top: -.04em; }
-  .cast { aspect-ratio: 390 / 316; margin-top: 30px; }
-  .ch { left: var(--mx); bottom: calc(var(--my) - .4%); width: var(--mw); }
-  .ch.lg { display: none; }
-  .say b { font-size: 20px; }
 }
 
-/* ---------- 学習ゲーム：作品ごとに色が変わる舞台 ---------- */
-.learn { background: var(--c); color: #fff; padding-block: clamp(36px, 3.4vw, 60px) clamp(44px, 5vw, 76px); transition: background-color .6s ease; }
-.learn-head { display: flex; align-items: end; gap: 12px 36px; }
-.learn-head p { flex: 1; font-size: clamp(17px, 1.5vw, 20px); font-weight: 700; line-height: 1.7; padding-bottom: .3em; }
-.still { flex: none; border: 2px solid rgb(255 255 255 / .55); background: none; color: #fff; border-radius: 999px; padding: 9px 18px; font-weight: 700; font-size: 15px; line-height: 1.4; }
-.still:hover { background: #fff; color: var(--c); }
+/* ---------- 最初の画面：流れる紹介 ---------- */
+.show { max-width: clamp(640px, calc((100svh - 500px) * 1.78), 1040px); margin: clamp(24px, 3vw, 40px) auto 0; padding: 0 var(--gut) clamp(30px, 4vw, 52px); }
+.slides { display: grid; gap: 32px; }
+.js .slides { gap: 0; } .js .slide { grid-area: 1 / 1; min-width: 0; opacity: 0; visibility: hidden; transition: opacity .5s ease, visibility 0s .5s; }
+.js .slide.is-on { opacity: 1; visibility: visible; transition: opacity .5s ease; }
+.slide-art { border-radius: 28px; overflow: hidden; aspect-ratio: 16 / 9; background: var(--alt); }
+.slide-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.slide-txt h2 { margin-top: 16px; font-weight: 800; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.2; }
+.slide-txt .tag { margin-top: 4px; font-weight: 700; font-size: clamp(17px, 1.7vw, 21px); line-height: 1.6; text-wrap: balance; }
+.slide-txt .acts { justify-content: center; margin-top: 14px; }
+.slide-txt .bt-main { background: var(--ink); color: var(--bg); }
+.slide-txt .bt-sub { border-color: var(--line); }
+.show-bar { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-top: 22px; }
+.dots { display: grid; grid-template-columns: repeat(6, minmax(0, 56px)); gap: 10px; justify-content: center; width: 100%; }
+html:not(.js) .dots { display: none; }
+.dots button { position: relative; padding: 0 0 9px; border: 0; background: none; opacity: .45; transition: opacity .2s; }
+.dots button[aria-selected="true"], .dots button:hover { opacity: 1; }
+.dots img { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 26%; }
+.dots i { position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; border-radius: 4px; background: var(--c); transform: scaleX(var(--p, 0)); transform-origin: 0 50%; }
+.dots button:not([aria-selected="true"]) i { display: none; }
+.still { border: 2px solid var(--line); background: none; color: var(--muted); border-radius: 999px; padding: 6px 16px; font-weight: 700; font-size: 14px; line-height: 1.4; }
+.still:hover { border-color: var(--ink); color: var(--ink); }
 html:not(.js) .still { display: none; }
-.tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: clamp(20px, 2vw, 30px); }
-.tabs button { position: relative; display: flex; align-items: center; gap: 14px; padding: 12px; border: 0; border-radius: 20px; background: rgb(0 0 0 / .18); color: #fff; font-weight: 700; font-size: clamp(16px, 1.45vw, 19px); line-height: 1.25; text-align: left; overflow: hidden; transition: background .25s, color .25s; }
-.tabs img { width: 54px; height: 54px; border-radius: 14px; flex: none; }
-.tabs button:hover { background: rgb(0 0 0 / .3); }
-.tabs [aria-selected="true"], .tabs [aria-selected="true"]:hover { background: #fff; color: #1E1B22; }
-.tabs i { position: absolute; left: 0; bottom: 0; height: 5px; width: 100%; background: var(--c); transform: scaleX(var(--p, 0)); transform-origin: 0 50%; }
-.tabs button:not([aria-selected="true"]) i { display: none; }
-html:not(.js) .tabs { display: none; }
-.pans { display: grid; gap: 48px; margin-top: 20px; }
-.js .pans { gap: 0; } .js .pan { grid-area: 1 / 1; }
-.pan { display: grid; grid-template-columns: minmax(0, 1.72fr) minmax(0, 1fr); gap: clamp(28px, 3.6vw, 56px); align-items: center; }
-.js .pan { opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility 0s .35s; }
-.js .pan.is-on { opacity: 1; visibility: visible; transition: opacity .35s ease; }
-.pan-art { padding-bottom: 100px; position: relative; }
-.frame { border-radius: 32px; overflow: hidden; aspect-ratio: 16 / 8.6; background: rgb(0 0 0 / .2); }
-.frame img { width: 100%; height: 100%; object-fit: cover; }
-.js .pan.is-on .frame img { animation: slowzoom 14s ease-out both; }
-@keyframes slowzoom { from { transform: scale(1.12) translateX(1.6%); } to { transform: none; } }
-.pan-txt h3 { font-weight: 800; font-size: clamp(34px, 3.9vw, 54px); line-height: 1.15; letter-spacing: -.02em; }
-.pan-txt .tag { margin-top: 12px; font-weight: 700; font-size: clamp(19px, 1.7vw, 23px); line-height: 1.5; }
-.pan-txt .desc { margin-top: 14px; }
-.pan-txt .on { margin-top: 12px; font-size: 16px; font-weight: 700; }
-.pan-txt .acts { margin-top: 24px; }
-.pan-txt .bt-main { background: #fff; color: #1E1B22; }
-.pan-txt .bt-sub { border-color: rgb(255 255 255 / .7); color: #fff; }
-.pan-txt .bt-sub:hover { background: #fff; color: var(--c); }
 .soon { font-weight: 700; font-size: 17px; }
-.flag { display: inline-block; margin-bottom: 14px; padding: 6px 14px; border-radius: 10px; background: #FFD84A; color: #1E1B22; font-weight: 700; font-size: 16px; line-height: 1.45; }
-.js .pan.is-on .pan-txt > * { animation: slidein .5s var(--ease) backwards; }
-.js .pan.is-on .pan-txt > :nth-child(2) { animation-delay: .05s; } .js .pan.is-on .pan-txt > :nth-child(3) { animation-delay: .1s; } .js .pan.is-on .pan-txt > :nth-child(n+4) { animation-delay: .15s; }
-@keyframes slidein { from { transform: translateX(28px); opacity: 0; } }
+
+/* ---------- 学習ゲーム：ほかの分野と同じカード ---------- */
+.group.learn { padding-bottom: clamp(48px, 6vw, 90px); }
+.game { grid-template-rows: auto auto auto auto 1fr; }
+.play { border-radius: 30px; overflow: hidden; background: var(--c); padding-bottom: 12px; }
+.frame { overflow: hidden; aspect-ratio: 16 / 9; }
+.frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 /* その場で遊べる問題 */
-.quiz { position: absolute; left: 4%; right: 4%; bottom: 0; display: grid; grid-template-columns: 124px 1fr; gap: 20px; align-items: center; padding: 14px 20px 14px 14px; border-radius: 26px; background: #fff; color: #1E1B22; box-shadow: 0 18px 34px -18px rgb(0 0 0 / .55); }
-html:not(.js) .quiz { display: none; } html:not(.js) .pan-art { padding-bottom: 0; }
+.quiz { display: grid; grid-template-columns: 112px 1fr; gap: 14px; align-items: center; margin: 12px 12px 0; padding: 14px; border-radius: 22px; background: #fff; color: #1E1B22; }
+html:not(.js) .quiz { display: none; } html:not(.js) .play { padding: 0; }
 .q-see { height: 102px; border-radius: 18px; background: color-mix(in srgb, var(--pc, var(--c)) 13%, #fff); display: grid; place-content: center; justify-items: center; text-align: center; overflow: hidden; }
 .q-see img { max-height: 90px; max-width: 106px; width: auto; }
 .q-see b { font-weight: 800; font-size: 34px; line-height: 1.2; color: var(--pc, var(--c)); white-space: nowrap; }
@@ -340,21 +311,18 @@ html:not(.js) .quiz { display: none; } html:not(.js) .pan-art { padding-bottom: 
 @media (max-width: 760px) { .index { grid-template-columns: 1fr; } }
 
 /* ---------- 学習ゲーム：スマホ ---------- */
-@media (max-width: 860px) {
-  .learn-head { display: block; } .learn-head p { margin-top: 8px; padding: 0; }
-  .still { margin-top: 16px; }
-  .tabs { gap: 8px; }
-  .tabs button { flex-direction: column; gap: 6px; padding: 9px 2px 13px; font-size: 14px; letter-spacing: -.02em; text-align: center; word-break: keep-all; border-radius: 18px; }
-  .tabs img { width: min(58px, 15vw); height: auto; aspect-ratio: 1; }
-  .pans { margin-top: 18px; }
-  .pan { grid-template-columns: minmax(0, 1fr); gap: 24px; align-content: start; align-items: start; }
-  .pan-art { padding-bottom: 0; }
-  .frame { border-radius: 26px; aspect-ratio: 16 / 10; }
-  .quiz { position: relative; left: 0; right: 0; margin: -34px 12px 0; grid-template-columns: 96px 1fr; gap: 12px 14px; padding: 14px; border-radius: 22px; }
+@media (max-width: 1100px) {
+  .quiz { grid-template-columns: 96px 1fr; gap: 12px 14px; }
   .q-main { display: contents; } .q-ask { align-self: center; } .q-opts { grid-column: 1 / -1; margin-top: 0; gap: 8px; }
   .q-see { height: 88px; border-radius: 16px; } .q-see img { max-height: 78px; max-width: 84px; } .q-see b { font-size: 26px; } .q-see b.lng { font-size: 20px; }
   .q-opts button { font-size: 16px; padding: 8px 2px; letter-spacing: -.01em; }
-  .pan-txt .bt { flex: 1 1 0; padding-inline: 12px; }
+}
+@media (max-width: 720px) {
+  .play { border-radius: 26px; }
+  .slide-art { border-radius: 20px; }
+  .slide-txt .acts { flex-wrap: nowrap; gap: 8px; }
+  .slide-txt .bt { flex: 1 1 0; min-width: 0; padding-inline: 4px; font-size: 15px; white-space: nowrap; }
+  .show-bar { margin-top: 16px; }
 }
 
 /* ---------- 動きを止める ---------- */
